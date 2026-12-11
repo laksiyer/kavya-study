@@ -1,0 +1,92 @@
+[
+  {
+    "verse": "KS-01-001",
+    "original": "image116.png",
+    "replacement": "ks-01-image116.jpg",
+    "file_title": "File:Himalayas.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Himalayas.jpg",
+    "creator": "NASA / Johnson Space Center",
+    "license": "Public domain",
+    "credit": "Geographic view from orbit; not the same map"
+  },
+  {
+    "verse": "KS-01-002",
+    "original": "image138.png",
+    "replacement": "ks-02-image138.jpg",
+    "file_title": "File:ILRI, Stevie Mann - Villager and calf share milk from cow in Rajasthan, India.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:ILRI,_Stevie_Mann_-_Villager_and_calf_share_milk_from_cow_in_Rajasthan,_India.jpg",
+    "creator": "ILRI / Stevie Mann",
+    "license": "CC BY 2.0",
+    "credit": "Farmer milking a cow with calf nearby"
+  },
+  {
+    "verse": "KS-01-005",
+    "original": "image28.png",
+    "replacement": "ks-05-image28.jpg",
+    "file_title": "File:Himalaya sunrise.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Himalaya_sunrise.jpg",
+    "creator": "Ali Sabbagh",
+    "license": "CC0",
+    "credit": "Sunlit Himalayan peaks; alternative"
+  },
+  {
+    "verse": "KS-01-007",
+    "original": "image95.png",
+    "replacement": "ks-07-image95.jpg",
+    "file_title": "File:Himalayan Birch (Betula utilis) growing in Pangi, Mebar Kanda, Kinnaur.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Himalayan_Birch_(Betula_utilis)_growing_in_Pangi,_Mebar_Kanda,_Kinnaur.jpg",
+    "creator": "Rakeshk9548",
+    "license": "CC BY-SA 4.0",
+    "credit": "Himalayan birch bark"
+  },
+  {
+    "verse": "KS-01-007",
+    "original": "image126.png",
+    "replacement": "ks-07-image126.jpg",
+    "file_title": "File:Elephas Maximus Trunk Closeup.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Elephas_Maximus_Trunk_Closeup.jpg",
+    "creator": "AlexanderKlink",
+    "license": "CC BY 3.0",
+    "credit": "Asian elephant skin detail; check spot resemblance"
+  },
+  {
+    "verse": "KS-01-009",
+    "original": "image64.png",
+    "replacement": "ks-09-image64.jpg",
+    "file_title": "File:Sri Lanakan Elephant Rubbing Ear on Tree at Yala National Park.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sri_Lanakan_Elephant_Rubbing_Ear_on_Tree_at_Yala_National_Park.jpg",
+    "creator": "C.J.Hatton",
+    "license": "CC BY-SA 4.0",
+    "credit": "Asian elephant rubbing head against tree"
+  },
+  {
+    "verse": "KS-01-013",
+    "original": "image143.png",
+    "replacement": "ks-13-image143.jpg",
+    "file_title": "File:Yak in Langtang Valley.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Yak_in_Langtang_Valley.jpg",
+    "creator": "Santosh Yonjan",
+    "license": "CC BY-SA 4.0",
+    "credit": "White yak in Himalayan valley"
+  },
+  {
+    "verse": "KS-01-014",
+    "original": "image142.png",
+    "replacement": "ks-14-image142.jpg",
+    "file_title": "File:Misty Garhwal Himalayan peaks seen from Joshimath.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Misty_Garhwal_Himalayan_peaks_seen_from_Joshimath.jpg",
+    "creator": "Rohanshah657",
+    "license": "CC BY-SA 4.0",
+    "credit": "Clouds obscuring Himalayan hills"
+  },
+  {
+    "verse": "KS-01-015",
+    "original": "image107.png",
+    "replacement": "ks-15-image107.jpg",
+    "file_title": "File:Cedrus deodara foliage, Cloud's End nature trail, Mussorie, India.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cedrus_deodara_foliage,_Cloud%27s_End_nature_trail,_Mussorie,_India.jpg",
+    "creator": "Akanksha Shrivastava",
+    "license": "CC BY-SA 4.0",
+    "credit": "Deodar foliage with water droplets"
+  }
+]

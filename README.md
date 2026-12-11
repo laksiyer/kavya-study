@@ -42,3 +42,14 @@ The first five verses now have additional study layers, including editorial tran
 
 ## v0.5 — Author’s study notes (2026-12-11)
 The user approves publication of their original study notes as a separate section, स्वाध्यायटिप्पण्यः (Author’s Study Notes). Keep them verbatim, clearly distinguished from Mallinātha, Kale, and new editorial analysis. The first 16 verses’ original notes are published by default, uncollated, in a closed dropdown. Set `publish_pilot_author_notes` to `false` in `private/public-release.json` to disable automatic pilot notes; explicit `approved_notes` overrides remain supported. Review future verse notes before export, especially English or third-party excerpts. Original images are preferred. No watermark is not evidence of permission; the existing rights/attribution gate remains unchanged. Preserve original images privately and use licensed equivalents or independently composed illustrations when needed.
+
+### v0.6 update (1.1–1.16)
+Extract incremental ZIP directly into the permanent project root, preserving `private/` and `.git/`.
+1. Run `import-mallinatha.bat` (online, Python 3); check the output for successful mapping of verses.
+2. Run `import-himalaya-images.bat` (online, Python 3). Nine identified source photographs will be attempted; unavailable or mismatched licenses are skipped. Cached images are distinct from original images.
+3. Run `build-site.bat` and preview; use GitHub Desktop commit/push after reviewing. If `private/public-release.json` exists and explicitly disables imported commentary, set `publish_imported_mallinatha` to true there only when you intend to publish the attributed source text.
+4. Original image archive and personal data are not altered. Kale and complete English Mallinātha translation are still pending; see PROJECT_STATUS.md.
+
+## Current instructions: v0.7 first-release candidate (supersedes older setup above)
+Extract this incremental update directly into F:\github\kavya-study, after making a backup. Do not replace or delete private/ or .git/. Run prepare-release.bat online (Python 3 via py launcher). It attempts Mallinātha, Kale and image imports and then generates docs/. It reports failures rather than claiming successful imports. If an import fails, the existing data are retained where possible; inspect console messages and private/sources/. Reopen open-study.bat for the local version. Review the public edition in docs/index.html, then run check-public.bat and use GitHub Desktop to commit/push. Pages must use main /docs.
+Kale import fallback: save both linked Canto I pages as UTF-8 plain text or HTML, then run `py -3 import-kale.py translation.txt notes.txt`. Both must parse before replacing private/kale-import.js. Uncorrected OCR can be difficult to read, especially Sanskrit quotations; compare with the scan. See PROJECT_STATUS.md for current limitations.

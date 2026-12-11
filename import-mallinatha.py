@@ -47,14 +47,14 @@ def main():
     archive=ROOT/'private'/'sources'; archive.mkdir(exist_ok=True)
     (archive/'mallinatha-sarga01-wikisource.txt').write_text(raw,encoding='utf8')
     out=extract(raw)
-    missing=sorted(set(range(1,17))-out.keys())
+    missing=sorted(set(range(1,18))-out.keys())
     if missing: raise ValueError(f'Could not confidently map pilot verses {missing}. Raw text saved to private/sources; existing reader unchanged.')
     source=URL if rev is None else 'https://sa.wikisource.org/w/index.php?oldid='+str(rev)
-    data={f'KS-01-{n:03}':{'status':'विकिस्रोतः · पाठपरीक्षा अपेक्षिता','text':out[n],'sources':[{'label':f'विकिस्रोतः · सञ्जीविनी · १.{n}','url':source},{'label':'Wikisource transcription · CC BY-SA','url':LICENSE}]} for n in range(1,17)}
+    data={f'KS-01-{n:03}':{'status':'विकिस्रोतः · पाठपरीक्षा अपेक्षिता','text':out[n],'sources':[{'label':f'विकिस्रोतः · सञ्जीविनी · १.{n}','url':source},{'label':'Wikisource transcription · CC BY-SA','url':LICENSE}]} for n in range(1,18)}
     target=ROOT/'private'/'mallinatha-import.js'; temp=target.with_suffix('.tmp')
     temp.write_text('window.KAVYA_MALLINATHA_IMPORT = '+json.dumps(data,ensure_ascii=False,indent=2)+';\n',encoding='utf8'); temp.replace(target)
-    (archive/'mallinatha-import-report.json').write_text(json.dumps({'source':source,'revision':rev,'imported_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'recognized_commentary_numbers':sorted(out),'displayed':list(range(1,17)),'status':'uncollated digital witness; whitespace normalized only','license':LICENSE},ensure_ascii=False,indent=2),encoding='utf8')
-    print(f'Success: {len(out)} verse commentaries recognized. First 16 now available in the reader. Reopen open-study.bat.')
+    (archive/'mallinatha-import-report.json').write_text(json.dumps({'source':source,'revision':rev,'imported_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'recognized_commentary_numbers':sorted(out),'displayed':list(range(1,18)),'status':'uncollated digital witness; whitespace normalized only','license':LICENSE},ensure_ascii=False,indent=2),encoding='utf8')
+    print(f'Success: {len(out)} verse commentaries recognized. First 17 now available in the reader. Reopen open-study.bat.')
 if __name__=='__main__':
     try: main()
     except Exception as e: print('IMPORT NOT COMPLETED:',e); sys.exit(1)

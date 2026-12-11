@@ -2,7 +2,7 @@
 import subprocess, sys, re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
-ROOT_FILES={'.gitignore','AGENTS.md','PROJECT_STATUS.md','README.md','index.html','open-study.bat','import-mallinatha.bat','import-mallinatha.py','build-site.py','build-site.bat','publish.bat','publish-site.py','preview-public.bat','check-public.bat','public-release.example.json','PUBLICATION.md'}
+ROOT_FILES={'.gitignore','AGENTS.md','PROJECT_STATUS.md','README.md','index.html','open-study.bat','import-mallinatha.bat','import-mallinatha.py','build-site.py','build-site.bat','publish.bat','publish-site.py','preview-public.bat','check-public.bat','public-release.example.json','PUBLICATION.md','himalaya-study.js','himalaya-17.js','himalaya-image-sources.json','import-himalaya-images.py','import-himalaya-images.bat','import-kale.py','prepare-release.bat'}
 DOC_FILES={'index.html','data.js','scholarship.js','mallinatha-import.js','credits.html','.nojekyll','.kavya-generated'}
 def git(*args,check=True):
     r=subprocess.run(['git',*args],cwd=ROOT,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
@@ -11,7 +11,7 @@ def git(*args,check=True):
 
 def paths(r): return [p.decode('utf8','replace') for p in r.stdout.split(b'\0') if p.strip()]
 def allowed(p):
-    return p in ROOT_FILES or (p.startswith('docs/') and (p[5:] in DOC_FILES or re.fullmatch(r'images/[A-Za-z0-9._-]+\.webp',p[5:])))
+    return p in ROOT_FILES or (p.startswith('docs/') and (p[5:] in DOC_FILES or re.fullmatch(r'images/[A-Za-z0-9._-]+\.(?:webp|jpg)',p[5:])))
 def guard():
     root=Path(git('rev-parse','--show-toplevel').stdout.decode().strip()).resolve()
     if root!=ROOT: raise RuntimeError('Run in kavya-study repository root, not a parent repository.')
