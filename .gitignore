@@ -1,0 +1,9 @@
+# Private source data, notes, images and archives. Never force-add.
+/private/
+*.docx
+*-private-archive.zip
+__pycache__/
+*.tmp
+
+/.public-build-*/
+*.zip

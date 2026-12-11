@@ -1,0 +1,46 @@
+"""Fail-closed guard for the intended GitHub Pages repository. No force pushes."""
+import subprocess, sys, re
+from pathlib import Path
+ROOT=Path(__file__).resolve().parent
+ROOT_FILES={'.gitignore','AGENTS.md','PROJECT_STATUS.md','README.md','index.html','open-study.bat','import-mallinatha.bat','import-mallinatha.py','build-site.py','build-site.bat','publish.bat','publish-site.py','preview-public.bat','check-public.bat','public-release.example.json','PUBLICATION.md'}
+DOC_FILES={'index.html','data.js','scholarship.js','mallinatha-import.js','credits.html','.nojekyll','.kavya-generated'}
+def git(*args,check=True):
+    r=subprocess.run(['git',*args],cwd=ROOT,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+    if check and r.returncode: raise RuntimeError(r.stderr.decode('utf8','replace').strip() or 'git '+args[0]+' failed')
+    return r
+
+def paths(r): return [p.decode('utf8','replace') for p in r.stdout.split(b'\0') if p.strip()]
+def allowed(p):
+    return p in ROOT_FILES or (p.startswith('docs/') and (p[5:] in DOC_FILES or re.fullmatch(r'images/[A-Za-z0-9._-]+\.webp',p[5:])))
+def guard():
+    root=Path(git('rev-parse','--show-toplevel').stdout.decode().strip()).resolve()
+    if root!=ROOT: raise RuntimeError('Run in kavya-study repository root, not a parent repository.')
+    if git('check-ignore','--no-index','private/test.txt',check=False).returncode: raise RuntimeError('private/ is not ignored.')
+    tracked=paths(git('ls-files','-z'))
+    untracked=paths(git('ls-files','--others','--exclude-standard','-z'))
+    # Inspect reachable branch/tag history, including fetched origin refs. Ignoring a file is not enough.
+    history=paths(git('log','--all','--format=','--name-only','-z'))
+    bad=sorted({p.strip('\n') for p in tracked+history+untracked if p.strip('\n') and not allowed(p.strip('\n'))})
+    if bad: raise RuntimeError('Unexpected tracked/untracked/history paths; do not publish until inspected:\n'+'\n'.join(bad[:25]))
+    print('Git path safety check passed. Review content and GitHub Desktop Changes before publishing.')
+
+def main():
+    guard()
+    if '--check' in sys.argv: return
+    branch=git('branch','--show-current').stdout.decode().strip()
+    if branch!='main': raise RuntimeError('Expected branch main; use GitHub Desktop to switch.')
+    remote=git('remote','get-url','origin').stdout.decode().strip()
+    if remote not in {'https://github.com/laksiyer/kavya-study.git','https://github.com/laksiyer/kavya-study','git@github.com:laksiyer/kavya-study.git','git@github.com:laksiyer/kavya-study'}: raise RuntimeError('Origin is not the intended laksiyer/kavya-study repository.')
+    if git('diff','--cached','--quiet',check=False).returncode: raise RuntimeError('Existing staged changes. Review/commit them in GitHub Desktop first.')
+    # Fetch to check remote reachable history and reject diverged commits.
+    git('fetch','origin');guard()
+    exists=git('show-ref','--verify','--quiet','refs/remotes/origin/main',check=False).returncode==0
+    if exists and git('merge-base','--is-ancestor','origin/main','HEAD',check=False).returncode: raise RuntimeError('Remote main is not an ancestor of local main. Pull/reconcile in GitHub Desktop first.')
+    if input('Publish only the generated docs/ to origin/main? Type PUBLISH: ').strip()!='PUBLISH': print('Cancelled. Nothing pushed.');return
+    git('add','-A','--','docs');guard()
+    if git('diff','--cached','--quiet',check=False).returncode: git('commit','-m','Update public Kavya Study website')
+    # Any local unpushed commits are included in a normal push; user has been warned.
+    git('push','-u','origin','main');print('Pushed main. GitHub Pages deploys if configured for main /docs.')
+if __name__=='__main__':
+    try: main()
+    except Exception as e: print('PUBLISH STOPPED:',e);sys.exit(1)
