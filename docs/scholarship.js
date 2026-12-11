@@ -39,22 +39,30 @@ window.KAVYA_SCHOLARSHIP = {
       ]
     },
     "kale_translation": {
-      "status": "Source available · import pending",
-      "text": "Read the original translation at the linked digital edition. Local import pending.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "There is, in the northern quarter, the deity-sould lord of mountains (lit. immovable ones), by name Himalaya (the mansion of snow), who stands like the measuring rod of the earth, spanuing (the distance between; lit. having eutered) the Eastern and the Western occeans.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Translation, Canto I",
+          "label": "M. R. Kale · 1917 · translation I.1 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/02_TRANSLATION/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
     "kale_notes": {
-      "status": "Source available · import pending",
-      "text": "Read Kale’s original notes for Canto I at the linked digital edition. Local import pending; OCR requires comparison with the printed edition.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "sfeer &c.—A poet may introduce a poem by invoking a blessing (3⁄41⁄2ff:) on his readers or the audience, or by a salutation ( 7¤ímur ) to his favourite deity, or by indicating the subject (ajaïa ) at once, as horo. See Malli. The letter अ as representing Vishnu ( अकारो विष्णुरुद्दिष्टः see our note on ч017 Rag. I, 11) is auspicious (Mangalika). gateri içinThat is the region to the north of Central India or #suŻN, which is considered holy. area—having a divine being for its presiding or animating deity ( i, e. who is a deity himself ) and so having another and a divine form as distinguished from the Sthápara form. The purpose served by this epithet is explained by Malli. (gäareg…: i. . capacity to discharge tho functions of a living being ). हिमालय: - हिमवान्हेमकुदश्व निषधस्तस्य दक्षिणे । नीलश्वेतश्व सृङ्गी च उत्तर वर्षपर्वताः ॥ V. P. One Commentator strangely derives this as हि निश्वितं स्फुटं मा लक्ष्मीस्तस्या आलयः । अधिराज : –& Pradi. Tat comp. अधिरैश्वर्ये अधिकस्य राजा; Char. तोयनिधिः तोयानि निधीयन्तेऽस्मिन् । अवगाह्यAccording to the grammarian Bhaguri the 3 of 374 and 3174 is dropped; and according to the परिभाषा ’ आचार्य महणे च विभाषा qwqr’ i, e. when a rule is stated mentioning the name of an A’chârys, the rule becomes optional; so fruri, afya, &o. See El. Gr. p. 220. foot-note. Cf. qaiqcwgaramız: ergяræ S’âk, VII. p. 100. अश्वाध्यधुर्वसुमतीमतिरांचमानाः । Sis. V. 4. मन्दारमाला हरिणा faner S’ak. VII. 2. fa mý saá ígag; Bhatti. III. 47. i वितत्य कवचं पिना; मानदण्डःThe great length of the mountain justifies the Utprekshâ. —may be taken to mean, as done by the Com. (1) measure; or (2) the instrument of measuring. Or #a may mean the whole measure, according to the Sruti T पृथिवी तावन्मात्री हिमालयः । यावन्मात्री हिमालयस्तावन्मात्रा पृथिवी । (2)",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Notes, Canto I",
+          "label": "M. R. Kale · 1917 · notes I.1 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/03_NOTES/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
@@ -211,22 +219,30 @@ window.KAVYA_SCHOLARSHIP = {
       ]
     },
     "kale_translation": {
-      "status": "Source available · import pending",
-      "text": "Read the original translation at the linked digital edition. Local import pending.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "Whom, all the mountains, having fixed upon as the calf, while mount Meru, clever in milking, stood as the milker, milked from the earth (in the shape of a cow ), as directed by Prithu, brilliant jewels and great medicinal herbs.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Translation, Canto I",
+          "label": "M. R. Kale · 1917 · translation I.2 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/02_TRANSLATION/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
     "kale_notes": {
-      "status": "Source available · import pending",
-      "text": "Read Kale’s original notes for Canto I at the linked digital edition. Local import pending; OCR requires comparison with the printed edition.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "सर्वशैलाः -For the comp. seo Malli. and H. Gr. $ 227. ( g ). वत्सं - shows the importance of Himalaya as ranking next To Meru. मेरी - According to the Puránas Meru, the home of the gods, forms the central point of the earth, all the planets revolving round it and is in shape like the cup or seed-vessel of a lotus, the different Dwipas spreading out from it like leaves. It is formed of gold, having jewels on it, and is 84000 Yojanas in height, 16000 of which are buried in the earth. The Ganges falls from heaven on its peak and thence flows to the sea. Its summit is the residence of Brahman and the meeting place of the gods, Rshis, Gandharvas &c. मेरुर्मध्ये भुवनानां व भर्ता Kal. P. मेरुस्तु शुशुभे दिव्यो राजवत्समधिष्ठितः । आदित्यतरुणाभासो विधूम इव पावकः ॥ योजनानां सहस्राणि चतुरशीतिरुच्छ्रितः । प्रविष्टः षोडशाधस्तादष्टाविंशतिविंशतिः । विस्तारात्रिगुणस्तस्य परिणाहः समन्ततः ॥ Mat. P. The learned author of the A. H. V. shows that Meru is the terrestrial North Pole and quotes the following verses from the Mah. Bhár. Van, ch. 163 as describing its Polar characteristics - एनं त्वहरहरु सूर्याचन्द्रमसी ध्रुवं । प्रदक्षिणमुपावृस्य कुरुतः कुरुनन्दन ॥ ज्योतींषि चाप्यशेषेण सर्वाण्यनध सर्वतः । परियन्ति महाराज गिरिराजं प्रदक्षिणम् || स्वतेजसा तस्य नगोत्तमस्य महोपधीनां च तथा प्रभावात् । विभक्तभावो न बभूष कश्विदहनिशानां पुरुषप्रवीर । बभूव रात्रिदिवसश्च तेषां संवत्सरेणैव समानरूपः ॥ Seo A H. V. pp. 67, 69. 1 पृथूपदिष्टाम्Pointed out as possessing such and such characteristics by Prthu. Prthu was a mighty king, the son of Vena, son of Anga. Vena, by his wicked deeds and blasphemous language towards Vishnu, offended the sages who killed him with their Huñkáras (इति तेऽसत्कृतास्तेन द्विजाः पण्डितमानिना । भमायां मव्ययाञ्चायां तस्मै विदुर चुकुधुः ॥ हन्यतां हन्यतामेष पापः प्रकृतिदारुणः ॥ इत्थं व्यवसिता हन्तुमृषयो रूढमन्यवः । निजघ्नुहुंकतैर्वेनं हतमच्युतनिन्दया || B. P. IV. 4. 30. 31, 34.) The sages afterwards rubbed the right arm of the dead king and from it sprang the majestic Prthu glowing like Agni. He was immediately declared king. From him the earth received the name Pṛthvi. The subjects of Prthu being troubled by a famine applied to the king for the edible fruits and plants which the earth had withheld. Pṛthu took up his bow to compel the earth to yield the supply. She, however, fled in the form of a cow but submit. ted to the king afterwards and promised to yield the supply if a suitable calf were given to her so as to be able to secrete milk Prthu, thereupon, made Svayambhu Manu the calf, (3) milked the earth, and received the milk thus got in his hand. from which were produced corn, vogetables, fruits &c. For other particulars see Apte’s Dic. ; B. P. IV. chs. 15-18. The Earth was also milked in their turns by the sages, monntains &c. Cf. इति प्रियं हितं वाक्यं भुव आदाय भूपतिः । वत्सं कृत्वा मनुं पाणावदुहceकलोषधीः ॥ तथा परे च सर्वत्र सारमाददते बुधाः । ततोन्ये च यथाकामं बुदुहुः पृथुभाविताम् ।। ऋषये दुदुदुर्देवीमिन्द्रियेष्वथ सत्तम । वत्सं चहस्पति कृत्वा पयश्छन्दोमयं शुचि ॥गिरयो हिमवदत्सा नाना धातून् स्वसानुषु । सर्वे स्वमुख्यवत्सेन वे स्वे पात्रे पृथक् पयः । सर्वकामदुघां पृथ्वीं दुदुः पृथुभाविताम् ॥ B P IV. 18.12-20. Also Mat. P. गिरिभिर्वसुधा दुग्धा रत्नानि विविधानि च । औषधानि च दिव्यानि दोग्धा मेरुर्महाबलः ॥ वत्सोऽभूद्धि#aita &c. Sl, quoted in S. D. as an instance of the fault of the personal pronoun being understood.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Notes, Canto I",
+          "label": "M. R. Kale · 1917 · notes I.2 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/03_NOTES/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
@@ -330,22 +346,30 @@ window.KAVYA_SCHOLARSHIP = {
       ]
     },
     "kale_translation": {
-      "status": "Source available · import pending",
-      "text": "Read the original translation at the linked digital edition. Local import pending.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "Snow could not be a destroyer of beauty in the case of him who is the source of countless jewels; for one blemish is lost in a host of virtues, like the spot on the moon in her rays. ་",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Translation, Canto I",
+          "label": "M. R. Kale · 1917 · translation I.3 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/02_TRANSLATION/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
     "kale_notes": {
-      "status": "Source available · import pending",
-      "text": "Read Kale’s original notes for Canto I at the linked digital edition. Local import pending; OCR requires comparison with the printed edition.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "farofa-Merges in, is lost sight of i. e. is not noticed or taken into account इन्दु-इन्दु is ordinarily derived as उनस्यमृतमिति or उनत्ति चन्द्रिकया भुवनमिति, fr. उन्द् to ooze and the Unadi aff. उ. In the Veda, however it is said to mean a bright or sparkling drop of the Soma juice; ef. gare इन्दवः । Rg. I. 16. 16. It then came to signify & round little body and finally became a name of the moon like the wood Soma itself एको हि &c. cf the humorous retort on this (said to be composed by Achyutarao Modak, the celebrated rhetorician of Nasik) –एको हि दोषो गुणसंनिपाते निमज्जतीन्दोरिति यो बभाषे 1 न तेन दृष्टं कविना यथैको (नूनं न दृष्टं कविना पितेन * ) दारिद्र्यदोषो गुणराशि (कोटि) नाशी ॥ Cf. रहितरत्नचयान्न शिलोच्चयानपलताभवना न दरीभुवः । बिपुलिनाम्बुरुहा न सरिद्वधूरकुसुमान् दधतं न महीरुहः | Kir. V. 10. अद्भयः सरन्ती-",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Notes, Canto I",
+          "label": "M. R. Kale · 1917 · notes I.3 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/03_NOTES/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
@@ -449,22 +473,30 @@ window.KAVYA_SCHOLARSHIP = {
       ]
     },
     "kale_translation": {
-      "status": "Source available · import pending",
-      "text": "Read the original translation at the linked digital edition. Local import pending.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "Who bears on his peaks, a richness of metals, appearing like an untimely twilight, which, with its colours reflected into the pieces of clouds, leads to the amorous decking of the Apsarases (heavenly nymphs).",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Translation, Canto I",
+          "label": "M. R. Kale · 1917 · translation I.4 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/02_TRANSLATION/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
     "kale_notes": {
-      "status": "Source available · import pending",
-      "text": "Read Kale’s original notes for Canto I at the linked digital edition. Local import pending; OCR requires comparison with the printed edition.\nStudy prompt: Compare the alternative interpretation of vibhrama with Mallinātha.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "अप्सरस : - The courtesans of Heaven स्वप्सरसः sprung from water : so called because, according to the Rámáyana, they came out of the churued ocean-अप्सु निर्मथनादेव रसात्तस्माद्वरस्त्रियः । उत्पेतुर्मनुजश्रेष्ठ तस्मादप्सरसोऽभवन् ॥ Or because they are supposed to bathe frequently. Although the word is generally used in the plural, it is also found used in the sing. (as in the Bhashya on Pán. VIII. 4. 47 ) and dual ( अप्सरसाविति श्रुतिनिर्देशात् ); cf. Vik. अनप्सरेव प्रतिभासि According to the Mah. Bhár. they are the daughters of Kashyapa and It is said that the poet Gatakarpara being vanquished by Kálidasa in his Nalodaya as regards the composition of stanzas containing 4448 had this fling at the latter on this Sloka of the Kumårsambhava. कविनापि तेन may also be read as कवि - नापितेन ( & barber ). (4) Pradhā-इमं स्वप्सरसां वंशं विदितं पुण्यलक्षणम्। प्रधासूत महाभागा देवika: g For the principal Apsarases see note on III. 17. विभ्रमार्थ मण्डनानि विभ्र० विभ्रम is used here in the sense of From ‘amorous sport. Decorations which added grace to their amorous gestures. The second sense given by Malli. viz. the misplacing of ornaments on the person through hurry and confusion does not seem to be natural, Cf. विलासिनीविभ्रमदन्तपत्रम् Rag. VI. 17. बलाहक –& compound of the पृषोदरादि class. The comp. gāzt ( qaa 377 ) is formed by the dropping of a; so comp. of irregular formation is explained by classing it under the head of garzy (Pán. VI. 3. 109); here aft is changed to ब and व to ल. अकालसन्ध्याम् - Twilight ont of the proper time. The large mass of red minerals imparted a red hue to the clouds over-hanging it, so that to a looker on from a distance the whole scone, the mineral-covered peaks together with the alouds, presented an aspect of the evening sky. The affix 47 is added quà, the oxcellence here consisting in the plentifulness of the minerals. Cf. for a similar description नवविनिद्रजपाकुसुमत्विषां द्युतिमतां निकरेण महात्मनाम् । विहितसान्ध्यमयूखमिष कचिनिचितकाञ्चनभित्तिषु सानुषु ॥ Kir. V. 48. S1 quoted in the Kâv. Pr. VII. as an instance of the fault ‘obsoluteness.” The word forming part of the word and signifying ‘possession has that meaning overpowered by the sense of ‘intoxicated’ which it usually has as the fominine of 7-3 मत्ताशब्दः क्षीवार्थेन निहतार्थः ।",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Notes, Canto I",
+          "label": "M. R. Kale · 1917 · notes I.4 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/03_NOTES/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
@@ -568,22 +600,30 @@ window.KAVYA_SCHOLARSHIP = {
       ]
     },
     "kale_translation": {
-      "status": "Source available · import pending",
-      "text": "Read the original translation at the linked digital edition. Local import pending.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "To whose sunny peaks the Siddhas repair (for comfort) when troubled by showers, after having enjoyed the shadow fallen on the peaks below the clouds floating round the mountain’s zone.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Translation, Canto I",
+          "label": "M. R. Kale · 1917 · translation I.5 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/02_TRANSLATION/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
     "kale_notes": {
-      "status": "Source available · import pending",
-      "text": "Read Kale’s original notes for Canto I at the linked digital edition. Local import pending; OCR requires comparison with the printed edition.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "-The middle part of a mountain, Avya, comp.; of. पृथुनितम्बविलम्बिभिरम्बुदैः । Kir. V. 6. आतपवन्ति Perpetually exposed to the sun, being above the region of clouds, fagr:- dìffaðar: A class of semi-divine beings characterised by great holiness and purity and possessing the eight superhuman faculties or Siddhis viz. अणिमा महिमा चैव लघिमा गरिमा तथा । प्राप्तिः प्राकाम्यमीशित्वं वशित्वं चाष्ट सिद्धयः ॥ Sometimes कामा- is mentioned instead of fяr; see Apte’s Dic. They are said to inhabit the region between the earth and the sun. According to some their region is below the world of the moon, while the V. P. makes them occupy the region north of the sun and south of the seven Rishis. The poet, however, seems to refer here probably to those who had partially or kully acqnired the eight (सिद्धिरेषां विद्यते) Siddhis mentioned above by the practice of Yoga and who lived on the mountain. ( 5 ) धावू",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Notes, Canto I",
+          "label": "M. R. Kale · 1917 · notes I.5 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/03_NOTES/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
@@ -668,22 +708,30 @@ window.KAVYA_SCHOLARSHIP = {
       ]
     },
     "kale_notes": {
-      "status": "Source available · import pending",
-      "text": "Read Kale’s original notes for Canto I at the linked digital edition. Local import pending; OCR requires comparison with the printed edition.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "-P. p. p. of ar 1 P. A. to wash, to ruu &c.. also vita. The option is allowed by the afara (not being absolutely binding) of the rule a Pán. VII 2. 15. (i. 8. any root which takes g optionally somewhere does not tako इ before त, नृती गात्रविक्षेपे इत्यत्र इंदित्करणं यस्य विभाषेत्यस्यानित्यत्वज्ञापनार्थम् । तेन धावितमिभराजधियेत्यादि सिध्यति | Bhattoji in his Manorama द्विपा: - द्वाभ्यां ( with his trunk and mouth ) पिवतीति f7: 1 Huge elephants are supposed to develop pearls in their hoads. See the verse quoted by Malli. fg &c. These pearls are often described by poets as sticking to the nails of lions splitting open the temples of elephants. विदन्ति - The root विs occurs in several conjugations; cf. सत्तायां विद्यते ज्ञानेति कित्ते विचारणे । विदन्ते विदन्ति प्राप्तौ यल्लक श्वम् शेष्विदं Fala || Kafrai-For Himálaya’s being the home of lions of Rag. IV. 72. :-Name of a wild tribe or class of mountaineers like the Bhillas, Pulindas &c. and classed as Mlechchhas–भेदाः किरातशबरपुलिन्दा म्लेच्छजातयः । Amar. The characteristics of a म्लेच्छ are गोमांसभक्षको यस्तु लोकबाह्यं च भाषते । सर्वाचारविहानोसो म्लेच्छ इत्यभिधीयते ॥ The name is thus derived— fsi qüayfquafa uzoraîtâ who live on the borders of hills or mountains. Cf. पर्यन्ताश्रयिभिर्निजस्य सदृशं नानः किरातैः कृतम् । Rat. II. 3. For further particulars see notes on sl. 15.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Notes, Canto I",
+          "label": "M. R. Kale · 1917 · notes I.6 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/03_NOTES/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
     "kale_translation": {
-      "status": "Source available · import pending",
-      "text": "Read the original translation at the linked digital edition. Local import pending.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "Where the Kirâtas (mountaineers) track the spoor of the lions that have killed elephants by the pearls dropping from the cavities of their claws, though they do not see their foot-marks, the blood stains being washed away by the streamlets of melted snow.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Translation, Canto I",
+          "label": "M. R. Kale · 1917 · translation I.6 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/02_TRANSLATION/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
@@ -759,22 +807,30 @@ window.KAVYA_SCHOLARSHIP = {
       ]
     },
     "kale_notes": {
-      "status": "Source available · import pending",
-      "text": "Read Kale’s original notes for Canto I at the linked digital edition. Local import pending; OCR requires comparison with the printed edition.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "gorg-Elephants when about fifty years old पञ्चाशद्वर्षदेशीयाः ) are said to have red spots appearing on their (skin. The age of an elephant may be known from these. The characters on the barks resemble the red dots. विद्याधरसुन्दरी - विद्याया मन्त्रादेः गुटिकाअनादिविषयिण्याश्व धराः विद्याधराः kinds of demi-gods, thus described by Wilson-‘A class of spirits who reside upon the loftiest peaks of the Himalaya mountains, who possess superhuman longevity and faculties and the knowledge of what is passing beyond their presence. They have in many cases been mortals and are constantly connected with human beings in friendship and enmity, love and hate.\" Wilson’s works Vol. IV. p. 115. The Vidyadharas, the Kinnaras, the Kimpurushas and the Gandharvas, so often mentioned as residing on the peaks of the Himalayas and the mountain Hemakŝṭa, a hill to the North of the Himalayas, were probably some hardy races who on account of their superior strength, beauty of person and the knowledge of magic, were at first looked upon with admiration and after- ( 6 ) wards magnified into semi-divine beings by the Aryas. अनक्रलेख - Epistles expressive of love, often in verse ( मदनावस्थासूचकाः श्लोकगाथाः ).",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Notes, Canto I",
+          "label": "M. R. Kale · 1917 · notes I.7 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/03_NOTES/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
     "kale_translation": {
-      "status": "Source available · import pending",
-      "text": "Read the original translation at the linked digital edition. Local import pending.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "Where the barks of the birch trees, having characters written on them with mineral fluld, and so resembling the red spots on (the bodies of full grown) elephants, become useful to the Vidyadhara damsels for amatory correspondence.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Translation, Canto I",
+          "label": "M. R. Kale · 1917 · translation I.7 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/02_TRANSLATION/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
@@ -850,22 +906,30 @@ window.KAVYA_SCHOLARSHIP = {
       ]
     },
     "kale_notes": {
-      "status": "Source available · import pending",
-      "text": "Read Kale’s original notes for Canto I at the linked digital edition. Local import pending; OCR requires comparison with the printed edition.\nStudy prompt: Compare the parallel bamboo imagery in Raghuvaṃśa II.12 and Meghadūta.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "कीचक - Bamboos with holes which, as the wind passes through them, produce musical sounds. For a similar idea of स कीचकैर्मारुतपूर्णरन्धेः कूजद्भिरापादितवंशकृत्यम् | Rag. II. 12; शब्दायन्ते मधुरमनिलैः कीचकाः पूर्यमाणाः संसन्ताभिस्त्रिपुरविजयो गीयते किन्नरीभिः ॥ Mog. I. 58. The bamboos are here compared to flutes or pipes which the mountain fills with his breath in the shape of the wind blown from the mouth-like caves. किन्नराः - कुरिसता नराः केषांचिन्नरमुखाश्वकायत्वादन्येषामश्वमुखनर शरीरत्वात्; A Nitya-samása. So called because some have a human figure with the head of a horse, while others have a human head with the form of a horse. See S’is. IV. 38. They are classed with the Gandharvas and are described as heavenly minstrels. Like the Yakshas, they are the attendants of Kubera and are described as the sons of Pulastya - राक्षसाश्व पुलस्त्यस्य वानराः किन्नरास्तथा । यक्षाश्व मनुजव्याघ्र पुत्रास्तस्य च धीमतः ॥ B. P. See Wilson’s VP Vol. I pp. 82, 87. तान - A kind of protracted tone giving rise to different tones and on which depend the Rágas; soe Malli of यथा तानं विना राम: Bv, I. 119. The number of these is said to be 48. विस्तार्यन्ते प्रयोगा ये मूर्च्छना शेषस्थानप्र० –V. I wishes संभवाः । तानास्ते प्यूनपञ्चाशत्सप्तस्वरसमुद्भवाः ॥ to take up the place of the singers i. e. wishes to relieve them by taking up the chorus &c.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Notes, Canto I",
+          "label": "M. R. Kale · 1917 · notes I.8 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/03_NOTES/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
     "kale_translation": {
-      "status": "Source available · import pending",
-      "text": "Read the original translation at the linked digital edition. Local import pending.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "Who, as if wishes to play an accompaniment to (swell the music of) the Kinnaras, singing in a high pitch, by filling the holes of the bamboos with the wind breathed from the mouths of the caves. * (*)",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Translation, Canto I",
+          "label": "M. R. Kale · 1917 · translation I.8 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/02_TRANSLATION/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
@@ -941,22 +1005,30 @@ window.KAVYA_SCHOLARSHIP = {
       ]
     },
     "kale_notes": {
-      "status": "Source available · import pending",
-      "text": "Read Kale’s original notes for Canto I at the linked digital edition. Local import pending; OCR requires comparison with the printed edition.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "कपोल० See Rag. II. 37. सरल देवदारुविशेषः । दुमाणां - सरलाश्व ते दुमाश्च । A Karm comp. According to some such & comp.is not desirable. We should say तक्षकः सर्पः, रामो जामदग्न्यः &c. The भाष्यकार 88y8 तर्हि इमौ द्वौ शब्दो एकस्मिन्नर्थे युगपदवरुध्येते । वृक्षः शिंशपात । नेतयोरावश्यकः समावेशः । &c. Some say such a comp. should be taken as of the शाकपार्थिवादि class; सरलनामानो द्रुमाः सरलद्रुमाः इति कथंचित् शाकपार्थिवादित्वम् । Kaiyata says such a comp. msy be allowed to make the sense clear; विशेषणविशेष्ययोः सम्बन्धिकतया अन्यतरोपादानमात्रेणेतराक्षेपसम्भवे उभयोपादानं स्पष्टार्थम् । The poets use such compounds and the later grammarians justify them. See further on स देवदारुद्रुमवेदिकाय &c. III. 44. Cf. अथ जयाय तु मेरुमहीसृतः &o Kir. V. 1. सुरभीकरोसिन सुरभीणि असुरभीणि सानि सुरभीणि सम्पद्यमानानि करोति. A Chot formation.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Notes, Canto I",
+          "label": "M. R. Kale · 1917 · notes I.9 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/03_NOTES/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
     "kale_translation": {
-      "status": "Source available · import pending",
-      "text": "Read the original translation at the linked digital edition. Local import pending.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "Where the odour, born of the milky juice flowing from the cedar (Sarala) trees, rubbed against by elephants to ease the itching sensation of their temples, makes the peaks fragrant.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Translation, Canto I",
+          "label": "M. R. Kale · 1917 · translation I.9 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/02_TRANSLATION/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
@@ -1032,22 +1104,30 @@ window.KAVYA_SCHOLARSHIP = {
       ]
     },
     "kale_notes": {
-      "status": "Source available · import pending",
-      "text": "Read Kale’s original notes for Canto I at the linked digital edition. Local import pending; OCR requires comparison with the printed edition.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "वनितासखानां Mark the comp. which must be dissolved as Gen. Tat, according to Pân. V. 4. 91. Had it not (7) been for this restriction it would have been readily taken as a Bah. See our note on महिषीसखः Rag. I. 48 अप्रैल० - तैलेन पूर्यन्त इति तैलपूराः न तैल० अतैलपूराः । Cf. आसन्नोषधयो नेतुनं तमस्नेहदीप1: Rag. IV. 75. argo-Malli. takes this as a Loc. Tat.; the anthority for it is - सप्तमी (s noun may be compounded with another noun in the Loo.) detached from the Sūtra सप्तमी शौण्डेः Pán. II. 1. 40. It may also be taken 85 सुरतार्थ प्रदीपाः । Quoted in Sar. K. and S. D. as an instance of Vibhávanâ. Cf. श्रीमल्लता भवनमोषधयः प्रदीपाः शय्या नवानि हरिचन्दनपल्लवानि | अस्मिन्नतिभ्रमनुदश्व सरोजवाताः स्मर्तु दिशन्ति न दिवः सुरसुन्दरीभ्यः || Kir. V. 28.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Notes, Canto I",
+          "label": "M. R. Kale · 1917 · notes I.10 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/03_NOTES/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
     "kale_translation": {
-      "status": "Source available · import pending",
-      "text": "Read the original translation at the linked digital edition. Local import pending.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "Where the (phosphorescent) herbs with their lustre shed into the interior of the caves, serve, at night, as lights requiring no feeding of oil, at the time of the amorous sports of the forest dwellers accompanied by fair females.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Translation, Canto I",
+          "label": "M. R. Kale · 1917 · translation I.10 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/02_TRANSLATION/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
@@ -1123,22 +1203,30 @@ window.KAVYA_SCHOLARSHIP = {
       ]
     },
     "kale_notes": {
-      "status": "Source available · import pending",
-      "text": "Read Kale’s original notes for Canto I at the linked digital edition. Local import pending; OCR requires comparison with the printed edition.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "शिलीभूत-न शिक्षा अशिलाः अशिला शिला सम्पन्नं शिलीभूतं Ches formation दुर्वहं दुःखेन वोढुं शक्यं दुर्वहं; now see com भार्ताः - i. a. by their weight. ; P. p. p. of ऋ with आ.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Notes, Canto I",
+          "label": "M. R. Kale · 1917 · notes I.11 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/03_NOTES/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
     "kale_translation": {
-      "status": "Source available · import pending",
-      "text": "Read the original translation at the linked digital edition. Local import pending.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "Where the As’vamukhi women do not leave off their lazy gait, bowed down as they are by (the weight of) the hips and full breasts difficult to bear, on the path on which the snow has formed into blocks, and which therefore bites the sides of the toes and the heels.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Translation, Canto I",
+          "label": "M. R. Kale · 1917 · translation I.11 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/02_TRANSLATION/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
@@ -1218,22 +1306,30 @@ window.KAVYA_SCHOLARSHIP = {
       ]
     },
     "kale_notes": {
-      "status": "Source available · import pending",
-      "text": "Read Kale’s original notes for Canto I at the linked digital edition. Local import pending; OCR requires comparison with the printed edition.\nStudy prompt: Compare the discussion of poetic fault with Mallinātha’s arthāntaranyāsa.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "दिवाकर - Upapada Tat. दिवा भीतं - There is a side reference to the owl (दिवाभीत which also does not venture ont during day time. ममस्वं –मम इश्यस्य भावः । Fr. मम ( treated as an Avyaya ममेति विभक्तिरूपे निपातः) and त्वम्. (Oan it be originally & compound of मम त्वं thou art mine?) उचैः शिरसां–उच्चैः शिरो येषां ते उच्चैः शिरस : Whoever seeks their protection-whether a good or a bad man-the noble minded regard him as their own and extend their protection to him. Cf. Bg. V. 18, This sl. is quoted in the K. Pr as an instance of अनुचितार्थता दोष or the fault in an Arthántaranyâsa called ‘groundlessness’ which amounts to improper signification. निर्विषयस्य ( अर्थान्तरन्यासस्य ) अप्युत्प्रेक्षा दूषणमनुचितार्थत्वमेव | Káv. Pradips. अत्र अचेतनस्य तमसो दिवाकरात् त्रास एव न संभवतीति कृत एव तत्प्रयोजितमद्रिणा परित्राणम् ।",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Notes, Canto I",
+          "label": "M. R. Kale · 1917 · notes I.12 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/03_NOTES/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
     "kale_translation": {
-      "status": "Source available · import pending",
-      "text": "Read the original translation at the linked digital edition. Local import pending.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "Who protects from the sun (the maker of light) in his caves darkness, hiding there for shelter, being as it were afraid of light (like the night-bird); indeed, with the exalted, a feeling of kinship (that he is their own) extends to the lowliest suppliant seeking their protection as to the (most) excellent.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Translation, Canto I",
+          "label": "M. R. Kale · 1917 · translation I.12 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/02_TRANSLATION/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
@@ -1309,22 +1405,30 @@ window.KAVYA_SCHOLARSHIP = {
       ]
     },
     "kale_notes": {
-      "status": "Source available · import pending",
-      "text": "Read Kale’s original notes for Canto I at the linked digital edition. Local import pending; OCR requires comparison with the printed edition.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "बालव्यजनै: These are part of the insignia of royalty. See Rag. III. 16. चमर्थ: - The Chamari is a kind of cow or the Yak of Tartary (Bos Grunnieus ) a deer according to Amara, from the bushy tails of which Châmaras are made. The Chamaris, by waving Chámaras over Himalaya, showed that he was really a King. Cf. व्याधूयन्ते निघुलतरुभिर्मअरीचामराणि । Vik. IV. 4.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Notes, Canto I",
+          "label": "M. R. Kale · 1917 · notes I.13 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/03_NOTES/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
     "kale_translation": {
-      "status": "Source available · import pending",
-      "text": "Read the original translation at the linked digital edition. Local import pending.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "Where the yaks prove his title, the “Lord of the mountains,” to be significant by (waving over him) the chauries (in the shape of their tails) as white as the rays of the moon, and having their beauty extended all round by the movements of the tails.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Translation, Canto I",
+          "label": "M. R. Kale · 1917 · translation I.13 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/02_TRANSLATION/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
@@ -1400,22 +1504,30 @@ window.KAVYA_SCHOLARSHIP = {
       ]
     },
     "kale_notes": {
-      "status": "Source available · import pending",
-      "text": "Read Kale’s original notes for Canto I at the linked digital edition. Local import pending; OCR requires comparison with the printed edition.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "अंशुक - अंशून सूत्राणि कायति or अंशवः विषयोऽस्य (अंशु+क) s thin garment of fine texture. For अंशुकाक्षेप of Meg. II. 7. यदृच्छया-या ऋच्छा अभिप्रायः (wish ) यदृच्छा तथा a Tat, of the मयूरव्यंसकादि class; accidentally ; hence without any effort on (8) the part of the women. तिरस्करिण्यः - तिरस्करोतीति ( णिनिः ), तिरस्कियतेऽनया ( ल्युट् ) इति बा. There is no Vriddhi, by the परिभाषा - संज्ञापूर्वको विधिरनित्यः.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Notes, Canto I",
+          "label": "M. R. Kale · 1917 · notes I.14 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/03_NOTES/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
     "kale_translation": {
-      "status": "Source available · import pending",
-      "text": "Read the original translation at the linked digital edition. Local import pending.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "Where the clouds, with their forms accidentally hanging over the entrances to the caverns serving as houses, become the screens for the women of the Kinnaras, shy at their garments being snatched away.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Translation, Canto I",
+          "label": "M. R. Kale · 1917 · translation I.14 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/02_TRANSLATION/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
@@ -1491,22 +1603,30 @@ window.KAVYA_SCHOLARSHIP = {
       ]
     },
     "kale_notes": {
-      "status": "Source available · import pending",
-      "text": "Read Kale’s original notes for Canto I at the linked digital edition. Local import pending; OCR requires comparison with the printed edition.\nStudy prompt: Compare the two interpretations of the peacock feathers.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "भागीरथी - भगीरथस्येयः तस्येदमित्यण् ; so called becanse the river was brought down from heaven by Bhagiratha. edtsoqi àçı-This leads to the inference that the breeze was cool. are:-drops of water scattered by the wind; शीकरोम्बुकणाः सृताः । Amara. According to some सीकर also. sfaggi: faua:—The Kirâtas are hill men living by hunting and clad in a dress made of peacock’s feathers. In the P’uránas they are mentioned along with the Mlechchhas and are described to be of a dark complexion, dwarfish in stature, with short arms and legs, projecting chin, broad flat nose, red eyes and twany hair. In some passages they are described as fierce bow-men, clad in hides and living upon fruits and rootsFraga-According to some commentators, Agitating the feathers of the peacocks (in the forests.) This sense is perhaps better. The peacocks are particularly mentioned because they have a long plumage which can be easily acted upon by the wind. It also indicates the abundance of peacocks on the mountain and explains why the breeze was gentle. The wind having met with obstruction from the peacocks’ feathers in its passage lost some of its force and became gentle. We have thus three different epithets to indicate respectively that the breeze was cool, fragrant and gentle. कविसमये वायुविविधा वर्ण्यत । शीतो मन्दः सुरभिश्व । भागीरथीस्पर्शाच्छीतः । Zagramafcgrin: 1 fuzimajosfq=sapna: 1 cf. Rag. I. 38, II. 13; Sak. III. 5. ( शक्यमरविन्दसुरभिः कणवाही मालिनीतरङ्गाणाम् । … 947:0). Malli, says that the hunters wore girdles of peacocks’ feathers round their waists to accelerate their motion and the wind broke through them. How far the feathers could have quickened their motion is a question. Perhaps the Kirátas wore the feathers for the sake of ornamentation. सप्तर्षि०",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Notes, Canto I",
+          "label": "M. R. Kale · 1917 · notes I.15 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/03_NOTES/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
     "kale_translation": {
-      "status": "Source available · import pending",
-      "text": "Read the original translation at the linked digital edition. Local import pending.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "From which the wind, which bears along with it the spray of the current of the Ganges and which ever and anon shakes the Devadârus (gods, trees) is enjoyed by the hunters who have done stalking the deer, agitating as it does the peacock’s feathers (attached by them to their waists).",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Translation, Canto I",
+          "label": "M. R. Kale · 1917 · translation I.15 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/02_TRANSLATION/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
@@ -1592,22 +1712,30 @@ window.KAVYA_SCHOLARSHIP = {
       ]
     },
     "kale_notes": {
-      "status": "Source available · import pending",
-      "text": "Read Kale’s original notes for Canto I at the linked digital edition. Local import pending; OCR requires comparison with the printed edition.\nStudy prompt: Compare the discussion of cosmography with the sunrise interpretation.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "-The names of the seven Rshis generally given are - मरीचिरत्रिः पुलहः पुलस्त्यः क्रतुरङ्गिराः । वसिष्ठश्व महाभागाः समेते agg: Bar: 11 The Kálikâ P. enumerates them thus-qवसिष्ठश्व विश्वामित्रोथ गोतमः । जमदग्निर्भरद्वाज एते सप्तर्षयो मताः ॥ They are described as fazfgfoga: Cf. Pratâpamártanḍaमरीचिरङ्गिरा अत्रिः पुलस्यः पुलहः क्रतुः । वसिष्ठश्वेति सप्तैते ज्ञेयाश्वित्रfafor: In the S’atapatha Bráh, and elsewhere they are(9) उत्तमान्यरुणः प्रातर्म- महान् ॥ From (weaving a mentioned as कश्यपोत्रिर्भरद्वाजो विश्वामित्रांथ गोतमः । जमदग्निर्वसिष्ठश्व ¤ÃÀ #qy: egar: 1 In another list Daksha is substituted for Vasistha. Astronomically represented the seven Rahis form the constellation Ursa Major or the Great Bear. The Rebis pluck the flowers for offering worship after they bathe in the Ganges. (‘f our note on V. 37. हस्ताव० केचिदवचितावित्यत्र पदभङ्गं कुर्वन्ति हस्तावचिती अशेषाणि । तत्र चर्मणि द्वीपिनं हन्तीतिवत् (1.) e. निमित्ते सप्तमी । But this is far-fetched. \" ध्यमानि च भास्करः । प्रबोधयति पद्मानि अधमान्यातपो Jin.’s com, as quoted by D. fasa-fañas varied garment of light or rays) or faatfæ rays з14¤ efa. wy: qiadna:-The late V. S. Chiplunkar finds fault with Malli.’s explanation and says that the peaks of the Him. need not be supposed to be above the sun’s course. According to him the poet describes the sun who is yet below the horizon as touching the lotuses with his slanting rays and so causing them to bloom. (See Kavi, P. pp. 49, 50). Mr. Deshpande, too, endorses this view. But I think, Malli, gives us the poet’s meaning. We in modern times may well be shocked at what might appear to be an extraordinary high flight of the poet’s imagination. But in such cases, before we pronounce our judgment, we must look to the ideas that prevailed when a particular poet lived. In the first place to make the sun below the horizon emit rays that could reach the top of the mountain and not on the mountain itself, while there is no ground for such a supposition. Secondly such a description would apply more or less to any other monutaiu. Thirdly such descriptions are not rare. In the Van, P. of the Mah, Bhår. we are told that the mountain Vindhya also, in jealousy of Meru, once rose so high as to obstruct the path of the Sun and other heavenly bodies and the gods had to request Agastya to check the upward progress of the mountain. See our notes on Rag. VI. 61. Here the poet follows the Purâņas which confounded the mountain Himálaya with Meru and transferred their characteristics to either. Thus the Ganges is described as falling on the tops of both; the Gandharvas &c. are said to reside on both and so on. See our note on Meru, Supra I. 2. The course of the sun is described as below that of the Saptarshis. Cf. infra. अधःप्रस्थापिताश्वेन समावर्जितकेतुना । सहस्रcheer aigragonegatigar: « VI. 7). The seven Rahis pluck the lotuses in the lakes on the highest peaks (TE— (10) otherwise this will lose its propriety) of the Himalayas. Therefore the path of the sun must be below the peaks. See Prof. Tilak’s A. II. V. p. 147.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Notes, Canto I",
+          "label": "M. R. Kale · 1917 · notes I.16 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/03_NOTES/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
     "kale_translation": {
-      "status": "Source available · import pending",
-      "text": "Read the original translation at the linked digital edition. Local import pending.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "Whose lotuses, growing in the lakes on the highest summits and left after being collected by the hands of the seven sages, the sun, moving on a lower level, blossoms by rays shooting upwards.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Translation, Canto I",
+          "label": "M. R. Kale · 1917 · translation I.16 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/02_TRANSLATION/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
@@ -1690,22 +1818,30 @@ window.KAVYA_SCHOLARSHIP = {
       "text": "उपजातिः (पादविभागपरीक्षा अपेक्षिता)।"
     },
     "kale_notes": {
-      "status": "Source available · import pending",
-      "text": "Read Kale’s original notes for Canto I at the linked digital edition. Local import pending; OCR requires comparison with the printed edition.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "-The essential things at a sacrifice, such as the Soma plant, a Khadira post. Palâs’a sticks and others. arafa-Brahmâ. The name, however, is commonly applied to the ten patriarchs, the sons of Brahmâ, sprung from the different parts of his body while engaged in medidation, viz. मरीचिरत्र्यङ्गिरसी पुलस्त्यः पुलहः कतुः । भृगुर्वसिष्ठो वक्षश्व दशमस्तत्र नारदः ॥ B. P. III. 2. 22. See Manu, I 32. कल्पियज्ञभागं - This shows that the mountain was raised to the rank of the gods entitled to a share of the oblations offered at a sacrifice.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Notes, Canto I",
+          "label": "M. R. Kale · 1917 · notes I.17 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/03_NOTES/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     },
     "kale_translation": {
-      "status": "Source available · import pending",
-      "text": "Read the original translation at the linked digital edition. Local import pending.",
+      "status": "Kale 1917 · uncorrected OCR; verify against print",
+      "text": "On observing him as the source of sacrificial requisites, and his strength as capable of holding up the earth, (3) the Lord of creation himself conferred on him the sovereignty of the mountains with a share in the sacrificial offerings attached to it.",
       "sources": [
         {
-          "label": "M. R. Kale, 1917 · Translation, Canto I",
+          "label": "M. R. Kale · 1917 · translation I.17 · digital transcription",
           "url": "https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/02_TRANSLATION/01/"
+        },
+        {
+          "label": "1917 edition catalogue",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp93921"
         }
       ]
     }

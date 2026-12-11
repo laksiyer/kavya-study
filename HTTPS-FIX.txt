@@ -1,0 +1,2 @@
+Kavya Study v0.7 HTTPS hotfix
+Extract these five files into F:\github\kavya-study, replacing the three import scripts. Run prepare-release.bat again. No private or public content is replaced by this patch. It uses curl.exe only when Python cannot handle HTTPS. TLS certificate verification remains enabled. If any imports fail, copy the exact errors before publishing.

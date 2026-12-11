@@ -4,6 +4,7 @@ Optional arguments: two saved UTF-8 HTML or plain-text files (translation, notes
 """
 import json,re,sys,urllib.request,pathlib,datetime
 from html.parser import HTMLParser
+from kavya_download import download
 ROOT=pathlib.Path(__file__).resolve().parent
 BASE='https://vishvasa.github.io/purANam/shaivam/kAvyam/padyam/kAlidAsaH_kumAra-sambhavam/TIkAH/kAle/'
 URLS=[BASE+'02_TRANSLATION/01/',BASE+'03_NOTES/01/']
@@ -57,8 +58,7 @@ def main():
  for i,url in enumerate(URLS):
   if len(sys.argv)==3:s=pathlib.Path(sys.argv[i+1]).read_text(encoding='utf-8-sig')
   else:
-   req=urllib.request.Request(url,headers={'User-Agent':'KavyaStudy/0.7 (public domain study text)'})
-   with urllib.request.urlopen(req,timeout=45) as resp:s=resp.read().decode('utf-8')
+   s=download(url,headers={'User-Agent':'KavyaStudy/0.7 (public domain study text)'},timeout=45).decode('utf-8')
   (archive/('kale-'+('translation' if i==0 else 'notes')+'-canto01.raw.txt')).write_text(s,encoding='utf8');raw.append(s)
  for i,kind in enumerate(('translation','notes')):
   for n,t in parse(raw[i],kind).items():

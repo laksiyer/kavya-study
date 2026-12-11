@@ -9,9 +9,11 @@ window.KAVYA_DATA = [
     "original_notes": [
       "उत्तरस्यां दिशि देवतात्मा हिमालयः नाम नगाधिराजः अस्ति । पूर्वापरौ तोयनिधी (समुद्रौ) विगाह्य (प्रविश्य) पृथिव्याः मानदण्डः इव स्थितः ॥"
     ],
-    "images": [],
+    "images": [
+      "ks-01-image116.jpg"
+    ],
     "links": [],
-    "visual_intent": ""
+    "visual_intent": "Geographic view from orbit; not the same map"
   },
   {
     "id": "KS-01-002",
@@ -24,9 +26,11 @@ window.KAVYA_DATA = [
       "सर्वशैलाः यं वत्सं परिकल्प्य दोहदक्षे दोग्धरि मेरौ स्थिते ",
       "पृथूपदिष्टां धरित्रीम् भास्वन्ति रत्नानि महौषधीश्च दुदुहुः ||"
     ],
-    "images": [],
+    "images": [
+      "ks-02-image138.jpg"
+    ],
     "links": [],
-    "visual_intent": ""
+    "visual_intent": "Farmer milking a cow with calf nearby"
   },
   {
     "id": "KS-01-003",
@@ -68,9 +72,11 @@ window.KAVYA_DATA = [
       "सिद्धाः  आमेखलं संचरतां घनानां  अधःसानुगतां  छायाम् निषेव्य ",
       "वृष्टिभिर् उद्वेजिताः यस्य (हिमाद्रेः) आतपवन्ति  शृङ्गाणि आश्रयन्ते ॥"
     ],
-    "images": [],
+    "images": [
+      "ks-05-image28.jpg"
+    ],
     "links": [],
-    "visual_intent": ""
+    "visual_intent": "Sunlit Himalayan peaks; alternative"
   },
   {
     "id": "KS-01-006",
@@ -98,9 +104,12 @@ window.KAVYA_DATA = [
       "यत्र धातुरसेन भूर्जत्वचः न्यस्ताक्षराः कुञ्जरबिन्दुशोणाः विद्याधरसुन्दरीणाम् अनङ्गलेखक्रियया उपयोगम् व्रजन्ति ||",
       "(यत्र  विद्याधरसुन्दरीणाम् अनङ्गलेखक्रियायाः कृते उपयोगकरं भवति)"
     ],
-    "images": [],
+    "images": [
+      "ks-07-image95.jpg",
+      "ks-07-image126.jpg"
+    ],
     "links": [],
-    "visual_intent": ""
+    "visual_intent": "Himalayan birch bark; Asian elephant skin detail; check spot resemblance"
   },
   {
     "id": "KS-01-008",
@@ -128,9 +137,11 @@ window.KAVYA_DATA = [
       "यत्र करिभिर् कपोलकण्डूः विनेतुं विघट्टितानां सरलद्रुमाणाम् ",
       "स्रुतक्षीरतया प्रसूतः गन्धः सानूनि सुरभीकरोति ||"
     ],
-    "images": [],
+    "images": [
+      "ks-09-image64.jpg"
+    ],
     "links": [],
-    "visual_intent": ""
+    "visual_intent": "Asian elephant rubbing head against tree"
   },
   {
     "id": "KS-01-010",
@@ -186,9 +197,11 @@ window.KAVYA_DATA = [
     "original_notes": [
       "चमर्यः इतः ततः लाङ्गूलविक्षेपविसर्पिशोभैः चन्द्रमरीचिगौरैः वालव्यजनैः यस्य (हिमवतः) गिरिराजशब्दं अर्थयुक्तं  कुर्वन्ति ||"
     ],
-    "images": [],
+    "images": [
+      "ks-13-image143.jpg"
+    ],
     "links": [],
-    "visual_intent": ""
+    "visual_intent": "White yak in Himalayan valley"
   },
   {
     "id": "KS-01-014",
@@ -200,9 +213,11 @@ window.KAVYA_DATA = [
     "original_notes": [
       "यत्र (हिमादरौ) अंशुकाक्षेपविलज्जितानां किंपुरुषाङ्गनानाम् दरीगृहद्वारविलम्बिबिम्बाः जलदाः यदृच्छया तिरस्करिण्यः भवन्ति ॥"
     ],
-    "images": [],
+    "images": [
+      "ks-14-image142.jpg"
+    ],
     "links": [],
-    "visual_intent": ""
+    "visual_intent": "Clouds obscuring Himalayan hills"
   },
   {
     "id": "KS-01-015",
@@ -214,9 +229,11 @@ window.KAVYA_DATA = [
     "original_notes": [
       "यत् मुहुः अन्विष्टमृगैः किरातैर् भागीरथीनिर्झरसीकराणां वोढा कम्पितदेवदारुः भिन्नशिखण्डिबर्हः वायुः आसेव्यते ||"
     ],
-    "images": [],
+    "images": [
+      "ks-15-image107.jpg"
+    ],
     "links": [],
-    "visual_intent": ""
+    "visual_intent": "Deodar foliage with water droplets"
   },
   {
     "id": "KS-01-016",

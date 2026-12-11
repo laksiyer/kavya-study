@@ -1,11 +1,12 @@
 """Fetch only the explicitly identified Commons files, verify license, and cache JPEG thumbnails.
 No original image is overwritten. Run on your own computer with internet access."""
 import json, pathlib, urllib.request, urllib.parse, time, sys
+from kavya_download import download
 ROOT=pathlib.Path(__file__).resolve().parent
 API='https://commons.wikimedia.org/w/api.php'
 HEADERS={'User-Agent':'KavyaStudy/0.6 (educational reader; https://github.com/laksiyer/kavya-study)'}
 def fetch(url):
-    with urllib.request.urlopen(urllib.request.Request(url,headers=HEADERS),timeout=30) as r: return r.read(25*1024*1024)
+    return download(url,headers=HEADERS,timeout=45)
 def main():
     entries=json.loads((ROOT/'himalaya-image-sources.json').read_text(encoding='utf8'))
     dest=ROOT/'private'/'replacements'; dest.mkdir(parents=True,exist_ok=True)
