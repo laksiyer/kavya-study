@@ -10,8 +10,9 @@ def git(*args,check=True):
     return r
 
 def paths(r): return [p.decode('utf8','replace') for p in r.stdout.split(b'\0') if p.strip()]
+MEGHADUTAM_FILES = {'meghadutam/build.py','meghadutam/install.py','meghadutam/reader.html','meghadutam/README.md','meghadutam/PROJECT_STATUS.md','setup-meghadutam.bat','open-meghadutam.bat','docs/meghadutam/index.html','meghadutam/library.html','docs/kumarasambhava.html'}
 def allowed(p):
-    return p in ROOT_FILES or (p.startswith('docs/') and (p[5:] in DOC_FILES or re.fullmatch(r'images/[A-Za-z0-9._-]+\.(?:webp|jpg)',p[5:])))
+    return p in ROOT_FILES or p in MEGHADUTAM_FILES or (p.startswith('docs/') and (p[5:] in DOC_FILES or re.fullmatch(r'images/[A-Za-z0-9._-]+\.(?:webp|jpg)',p[5:])))
 def guard():
     root=Path(git('rev-parse','--show-toplevel').stdout.decode().strip()).resolve()
     if root!=ROOT: raise RuntimeError('Run in kavya-study repository root, not a parent repository.')

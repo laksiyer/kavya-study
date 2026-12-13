@@ -124,6 +124,8 @@ def main():
             return f'<a href="{LICENSE_URLS[name]}">{escape(name)}</a>' if name in LICENSE_URLS else escape(name)
         credits=''.join(f'<li id="{escape(f)}">{escape(approved[f]["credit"])} — {escape(approved[f]["creator"])} — {license_html(approved[f]["license"])}. <a href="{escape(approved[f]["source"],quote=True)}">Source</a></li>' for f in sorted(used|set(copied))) or '<li>No illustrations cleared for this release.</li>'
         (out/'credits.html').write_text('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Credits | Kavya Study</title><style>body{font:17px/1.7 system-ui;max-width:800px;margin:2rem auto;padding:0 1rem;background:#fffdfa;color:#304d40}</style><h1>चित्रस्रोतांसि · Image credits</h1><a href="index.html">Back to reader</a><ul>'+credits+'</ul><p>Commentary transcription references and licenses are shown in the reader.</p></html>',encoding='utf8')
+        from meghadutam.build import add_public
+        add_public(out)
         (out/'.nojekyll').touch()
         # Never merge into old output: stale images must disappear. Refuse to overwrite arbitrary folders.
         if DOCS.exists() and not (DOCS/'.kavya-generated').is_file(): raise ValueError('Existing docs folder not owned by this builder. Back it up and rename it first.')

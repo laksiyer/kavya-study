@@ -33,3 +33,6 @@ The user approves publication of their original study notes as a separate sectio
 
 ## First-release candidate 0.7
 Scope KS 1.1–1.17 (Himālaya description). Retain original notes and images privately; publicly show approved author notes in closed sections and rights-cleared image equivalents only. All English layers must be closed initially. Preserve original digital OCR uncorrected with source labels, distinct from editorial translations; verify against scans before declaring a complete edition. Grammar: distinguish finite verbs, verbal derivatives, nominal stems and compounds; never automatically infer roots from a noun. For rasa/dhvani, distinguish traditional explicit classification from editorial suggestion. Do not force a separate rasa/dhvani classification onto every stanza.
+
+## Meghadūtam module
+See meghadutam/README.md and meghadutam/PROJECT_STATUS.md. Text-only reader; editable private Markdown; preserve raw sources, uncertain attributions, and all English in closed dropdowns. Do not publish unapproved new notes.
