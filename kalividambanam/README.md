@@ -8,3 +8,6 @@ See AGENTS.md and PROJECT_STATUS.md for source policy, progress and limitations.
 
 ## v1.0
 Cumulative study release: 102 verses, 580 selected grammar/compound entries (187 compounds), 482 sandhi entries, searchable finite-verb index, clickable annotated padaccheda. See PROJECT_STATUS.md for limits and pending collation. Preserve browser note namespace.
+
+## v1.1
+102 independent literary notes; six selected printed-edition corrections; expanded contextual grammar, compounds, principal sandhi sūtra links, five additional study indices and per-verse page references. All prior illustrations remain; four thematic pictures still pending. This is a study edition, not a definitive critical edition. See PROJECT_STATUS.md. Install over v1.0; keep local modifications backed up.

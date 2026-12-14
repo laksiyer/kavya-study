@@ -11,3 +11,9 @@
 
 ## v1.0 continuation
 Read PROJECT_STATUS.md first. Preserve all verse IDs and the existing note namespace. The clickable padaccheda shows only curated analyses; do not invent analysis for unannotated words. The finite-verb index derives from contextual grammar rows, not heuristic suffix recognition. The private sandhi-audit.py checks reconstruction, not linguistic or editorial correctness. Preserve variant notes, and keep compound-internal sandhi separate from external sandhi. Do not silently adopt GRETIL typos or claim the inaccessible 2005 printed edition was fully collated. Before future updates, back up data.json and record actual coverage and tests.
+
+## v1.1 checkpoint / continuation
+- Use the publisher's accessible printed Sanskrit witness: https://claysanskritlibrary.org/wp-content/uploads/2021/05/CSLSatiresNilakantha.pdf . Sanskrit pages 320–338 inspected visually. Six changes applied (12, 18, 22, 63, 71, 88); retain class and previous readings in notes. Other readings may still differ. Do not claim full diplomatic collation. No English translation reproduced.
+- `literary` is independent Sanskrit व्यङ्ग्यार्थः / काव्यविचारः, not a translation or traditional commentary; distinguish conclusion and devotional verses. `printedPage` links each verse to printed source. `sutra`/`sutraText` are principal references, not complete derivations. Indices collect selected contextual rows; no claim of exhaustive tagging.
+- Artwork pending for 53, 70, 75, 99: poor traveller and ironic medicine; slanderer at king's ear; miser visualizing a morsel as Meru; devotional refuge in Śiva. Generate standalone art, not promotional posters. Two failed posters excluded. Keep 11 original illustrations unchanged. English translation last.
+- User's next priority after this milestone is Meghadūtam, starting at 1.7 after the six-verse v0.6 pilot, preserving Mallinātha, Kale source rights, Obsidian notes, and Sanskrit-first layout. Do not overwrite other modules.

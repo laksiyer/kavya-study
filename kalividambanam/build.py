@@ -20,6 +20,19 @@ def verb_index(data):
     rows.append((g['base'],g['word'],g['analysis'],v['id']))
  rows.sort(key=lambda r:(r[0],r[3],r[1]))
  return '<details id="verbindex" class="analysis"><summary>तिङन्तसूची · '+dev(len(rows))+' प्रयोगाः</summary><p class="muted">धातुं, पदं, लकारं वा अन्विष्यतु। श्लोकसङ्ख्यां नुदतु।</p><input type="search" id="verbsearch" placeholder="धातुः / तिङन्तम् / लकारः" aria-label="तिङन्तान्वेषणम्"><div class="tablewrap"><table><thead><tr><th>धातुः / धात्वङ्गम्</th><th>तिङन्तम्</th><th>रूपविवरणम्</th><th>श्लोकः</th></tr></thead><tbody>'+''.join(f'<tr><td>{E(b)}</td><td>{E(w)}</td><td>{E(a)}</td><td><a href="#v{n}" class="versejump">{dev(n)}</a></td></tr>' for b,w,a,n in rows)+'</tbody></table></div></details>'
+def study_indices(data):
+ groups=[('krd','कृदन्तसूची',lambda g:not g['compound'] and bool(re.search(r'कृदन्त|कृत्यम्|क्तप्रत्यय|क्त्वा|ल्यबन्त|ल्यप्|तुमुन्|तव्य|अनीयर्|शतृ|शानच्|ण्यत्|ण्वुल्|घञ्',g['base']+' '+g['analysis'])) and not re.match(r'^(लट्|लृट्|लोट्|लङ्|विधिलिङ्),',g['analysis'])),('san','सन्नन्तप्रयोगाः',lambda g:not g['compound'] and bool(re.search(r'सन्नन्त|\+ सन्(?:$|[ ,;])',g['base']+' '+g['analysis']))),('nom','सुबन्तसूची',lambda g:not g['compound'] and bool(re.search(r'प्रथमा|द्वितीया|तृतीया|चतुर्थी|पञ्चमी|षष्ठी|सप्तमी',g['analysis'])) and not re.match(r'^(लट्|लृट्|लोट्|लङ्|विधिलिङ्),',g['analysis'])),('comp','समाससूची',lambda g:g['compound']),('avy','अव्ययसूची',lambda g:not g['compound'] and g['analysis']=='अव्ययम्')]
+ result=[]
+ for ident,title,pred in groups:
+  rows=sorted([(g['base'],g['word'],g['analysis'],v['id']) for v in data for g in v['grammar'] if pred(g)],key=lambda r:(r[0],r[3],r[1]))
+  result.append('<details class="analysis studyindex" id="idx-'+ident+'"><summary>'+title+' · '+dev(len(rows))+' प्रयोगाः</summary><input class="indexsearch" type="search" placeholder="पदम् / विवरणम्" aria-label="'+title+'"><div class="tablewrap"><table><thead><tr><th>आधारः / विग्रहः</th><th>पदम्</th><th>विवरणम्</th><th>श्लोकः</th></tr></thead><tbody>'+''.join(f'<tr><td>{E(b)}</td><td>{E(w)}</td><td>{E(a)}</td><td><a href="#v{n}" class="versejump">{dev(n)}</a></td></tr>' for b,w,a,n in rows)+'</tbody></table></div></details>')
+ return ''.join(result)
+def sandhi_table(rows):
+ if not rows:return '<p class="muted">विश्लेषणं क्रमशः योज्यते।</p>'
+ def cell(r):
+  if not r.get('sutra'):return '—'
+  num=r['sutra'];return '<a href="https://ashtadhyayi.com/sutraani/'+E(num)+'" target="_blank" rel="noopener noreferrer">'+E(r['sutraText'])+' ('+E(dev(num))+')</a>'
+ return '<div class="tablewrap"><table><thead><tr><th>पदम्</th><th>विच्छेदः</th><th>सन्धिः</th><th>मुख्यसूत्रम्</th></tr></thead><tbody>'+''.join('<tr><td>'+E(r['word'])+'</td><td>'+E(r['split'])+'</td><td>'+E(r['rule'])+'</td><td>'+cell(r)+'</td></tr>' for r in rows)+'</tbody></table></div>'
 def build(out,public=True,standalone=False):
  data=json.loads((BASE/'data.json').read_text(encoding='utf8')); art=json.loads((BASE/'art/manifest.json').read_text(encoding='utf8'))
  assert [v['id'] for v in data]==list(range(1,103)); nav=[];parts=[];theme=None;out=Path(out);out.mkdir(parents=True,exist_ok=True)
@@ -34,17 +47,17 @@ def build(out,public=True,standalone=False):
    theme=t;nav.append(f'<option value="theme-{n}">{E(t)} · {dev(n)}</option>');parts.append(f'<section class="theme" id="theme-{n}"><h2>{E(t)}</h2>')
   if str(n) in art:parts.append('<figure>'+''.join(f'<img src="{image(fn)}" alt="{E(t)} — चित्रम्" loading="lazy">' for fn in art[str(n)])+'</figure>')
   parts.append(f'<article id="v{n}" data-id="{n}" data-dev="{dev(n)}"><div class="num"><a href="#v{n}">॥ {dev(n)} ॥</a> · अनुष्टुप्</div><div class="verse">{E(v["mula"])} ॥ {dev(n)} ॥</div>')
-  parts.append(detail('split','पदच्छेदः',clickable_split(v))+detail('anvaya','अन्वयः',txt(v['anvaya']))+detail('meaning','तात्पर्यम्',txt(v['meaning'])))
-  parts.append(detail('sandhi analysis','सन्धिविच्छेदविवरणम्',table([(x['word'],x['split'],x['rule']) for x in v['sandhi']],['पदम्','विच्छेदः','सन्धिः'])))
+  parts.append(detail('split','पदच्छेदः',clickable_split(v))+detail('anvaya','अन्वयः',txt(v['anvaya']))+detail('meaning','तात्पर्यम्',txt(v['meaning']))+detail('literary','व्यङ्ग्यार्थः · काव्यविचारः',txt(v['literary'])))
+  parts.append(detail('sandhi analysis','सन्धिविच्छेदविवरणम्',sandhi_table(v['sandhi'])))
   parts.append(detail('compound analysis','समासविग्रहः',table([(x['word'],x['base'],x['analysis']) for x in v['grammar'] if x['compound']],['समस्तपदम्','विग्रहः','समासः'])))
   parts.append(detail('grammar analysis','व्याकरणदीपिका',table([(x['word'],x['base'],x['analysis']) for x in v['grammar'] if not x['compound']],['पदम्','धातुः / प्रातिपदिकम्','रूपविवरणम्'])))
-  if v['notes']:parts.append(detail('foot','टिप्पण्यः · पाठान्तराणि',''.join('<p>'+E(x)+'</p>' for x in v['notes'])))
+  parts.append(detail('foot','टिप्पण्यः · पाठान्तराणि','<p>वसुदेवसम्पादितं मुद्रितसंस्करणम् (२००५), पृ. '+dev(v['printedPage'])+' · <a href="https://claysanskritlibrary.org/wp-content/uploads/2021/05/CSLSatiresNilakantha.pdf#page='+str((v['printedPage']-320)//2*2+8)+'" target="_blank" rel="noopener noreferrer">सन्दर्भः</a></p>'+''.join('<p>'+E(x)+'</p>' for x in v['notes'])))
   parts.append(detail('personal','मम टिप्पण्यः','<p>Saved locally in this browser profile; anyone sharing the profile may read them. No website upload. Use the backup tools at the bottom.</p><textarea aria-label="मम टिप्पण्यः" placeholder="अत्र लिखतु…"></textarea><button class="clear" type="button">विलोपः</button> <small class="savestatus" aria-live="polite"></small>')+'</article>')
  parts.append('</section>'); cover=''
  if not public:
   src=ROOT/'private/kalividambanam/v000-1.webp'
   if src.is_file():shutil.copyfile(src,out/'cover.webp');cover='<figure><img src="cover.webp" alt="मूलपत्रस्य मुखचित्रम्"></figure>'
- s=(BASE/'reader.html').read_text(encoding='utf8').replace('<!--NAV-->',''.join(nav)).replace('<!--CONTENT-->',''.join(parts)).replace('<!--HOME-->','../index.html' if public else '../../docs/index.html').replace('<!--COVER-->',cover).replace('<!--VERBINDEX-->',verb_index(data))
+ s=(BASE/'reader.html').read_text(encoding='utf8').replace('<!--NAV-->',''.join(nav)).replace('<!--CONTENT-->',''.join(parts)).replace('<!--HOME-->','../index.html' if public else '../../docs/index.html').replace('<!--COVER-->',cover).replace('<!--VERBINDEX-->',verb_index(data)+study_indices(data))
  (out/'index.html').write_text(s,encoding='utf8')
  if not standalone:
   (out/'art').mkdir(exist_ok=True)
