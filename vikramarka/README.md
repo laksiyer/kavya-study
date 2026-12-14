@@ -17,3 +17,7 @@ Run setup-vikramarka.bat again, after extracting into the existing repository. P
 
 ## v1.0 RC1
 Cumulative release candidate; no need to reinstall v0.6. Extract into the existing repository, run setup-vikramarka.bat, inspect docs/vikramarka/index.html, and run check-public.bat. Sanskrit and English synopses for all 34 sections, 47 selected prose studies, searchable 52-entry verb index, 25 sections represented with art (one provisional). Final artwork remains pending for 25–32 and the epilogue, and the story 21 illustration needs correction. Full prose analysis and full translations beyond story 1 remain incomplete. See PROJECT_STATUS.md and AGENTS.md. Original text unchanged.
+
+
+## v1.0 — 2026-12-14
+Illustrated study-reader endpoint: all 34 sections now have representative artwork, including story 1 exact-count architectural SVG. New narrative panels 25–32 and epilogue; replaced story 21 artwork, but the visible count of siddhis/jewels is still not exact, explicitly disclosed in caption. The narrative paintings of 32 and epilogue are interpretive, not count-accurate architectural references; the canonical 32-step SVG remains authoritative. No change to original source, existing study data, or translations. Artwork first; prose analysis next; English full translations last, per user. All 124 verse padaccheda remain drafts; 47 selected prose studies. No claim of exhaustive scholarly review.

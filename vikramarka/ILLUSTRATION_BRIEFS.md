@@ -54,3 +54,7 @@ Bhoja stands humbly before the empty throne.
 ## उपसंहारः
 The released celestial maidens ascend to heaven; Bhoja subsequently worships the throne.
 > सर्वा अपि परिगृहीतसुरसुन्दरीविग्रहा दिवमुत्पेतुः
+
+
+## v1.0 — 2026-12-14
+Illustrated study-reader endpoint: all 34 sections now have representative artwork, including story 1 exact-count architectural SVG. New narrative panels 25–32 and epilogue; replaced story 21 artwork, but the visible count of siddhis/jewels is still not exact, explicitly disclosed in caption. The narrative paintings of 32 and epilogue are interpretive, not count-accurate architectural references; the canonical 32-step SVG remains authoritative. No change to original source, existing study data, or translations. Artwork first; prose analysis next; English full translations last, per user. All 124 verse padaccheda remain drafts; 47 selected prose studies. No claim of exhaustive scholarly review.
