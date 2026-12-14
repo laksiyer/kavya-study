@@ -4,3 +4,5 @@ Extract into existing F:\github\kavya-study, run setup-vikramarka.bat, inspect d
 All 34 text sections readable. Image files under vikramarka/art; exact whitelist extended by setup. New art needs new manifest entry, verified caption, and setup rerun. Translation is an independent draft in translations.json, not original source. Full source and aids stay under private; output only generated reader and explicitly selected art. See PROJECT_STATUS.md.
 
 Version 0.3: all 11 metre labels display in Devanagari in both the verse headers and the index; the original Markdown remains unchanged. The dedication is a muted, collapsed कृतज्ञता section near the footer, not in the hero.
+
+Version 0.4: the collapsed acknowledgement also credits Viveka Mahodaya for the OCR method, error reduction and digitization assistance. No source, art or teaching-aid changes.
