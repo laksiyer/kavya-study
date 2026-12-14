@@ -11,8 +11,9 @@ def git(*args,check=True):
 
 def paths(r): return [p.decode('utf8','replace') for p in r.stdout.split(b'\0') if p.strip()]
 MEGHADUTAM_FILES = {'meghadutam/build.py','meghadutam/install.py','meghadutam/reader.html','meghadutam/README.md','meghadutam/PROJECT_STATUS.md','setup-meghadutam.bat','open-meghadutam.bat','docs/meghadutam/index.html','meghadutam/library.html','docs/kumarasambhava.html'}
+VIKRAMARKA_FILES = ['docs/vikramarka/art/prologue.webp', 'docs/vikramarka/art/story-02.webp', 'docs/vikramarka/art/story-04.webp', 'docs/vikramarka/art/story-05.webp', 'docs/vikramarka/art/throne.svg', 'docs/vikramarka/index.html', 'open-vikramarka.bat', 'setup-vikramarka.bat', 'vikramarka/PROJECT_STATUS.md', 'vikramarka/README.md', 'vikramarka/art/manifest.json', 'vikramarka/art/prologue.webp', 'vikramarka/art/story-02.webp', 'vikramarka/art/story-04.webp', 'vikramarka/art/story-05.webp', 'vikramarka/art/throne.svg', 'vikramarka/build.py', 'vikramarka/install.py', 'vikramarka/reader.html', 'vikramarka/translations.json']
 def allowed(p):
-    return p in ROOT_FILES or p in MEGHADUTAM_FILES or (p.startswith('docs/') and (p[5:] in DOC_FILES or re.fullmatch(r'images/[A-Za-z0-9._-]+\.(?:webp|jpg)',p[5:])))
+    return p in VIKRAMARKA_FILES or p in ROOT_FILES or p in MEGHADUTAM_FILES or (p.startswith('docs/') and (p[5:] in DOC_FILES or re.fullmatch(r'images/[A-Za-z0-9._-]+\.(?:webp|jpg)',p[5:])))
 def guard():
     root=Path(git('rev-parse','--show-toplevel').stdout.decode().strip()).resolve()
     if root!=ROOT: raise RuntimeError('Run in kavya-study repository root, not a parent repository.')

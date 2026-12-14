@@ -17,3 +17,20 @@ Kale's original English translation and full notes for BOTH Pūrvamegha and Utta
 
 ## 0.4 Kale references
 Pūrvamegha 1–6: separate closed source panels for Kale translation and notes, printed page references and concise source-grounded reading guides. 1934 third revised edition (copyright notice and revisions present); full English text not reproduced. Earlier 1900 first edition and 1926 second edition identified, scans not located. Preserve the independent draft translation under its own heading. Text fragment highlighting is browser-dependent; source links and printed page numbers remain available. No notes overwritten. Priority: obtain early edition and transcribe the actual complete notes and translation for both halves, not replace them with summaries.
+
+## v0.5 — source acquisition and private integration
+
+- User-supplied 1934 Kale scan archived byte-for-byte (252 PDF pages); source navigation to both halves, translation and notes.
+- Pūrvamegha 1–6: six manually transcribed English translations, with scan page links; complete original notes accessible as facsimiles (printed pp. 1–13). English panels collapsed. Full editable notes transcription and textual collation still pending.
+- Public reuse rights of revised 1934 edition remain unresolved. Public build deliberately retains source links and editorial summaries only. No original user study notes changed.
+- PDF appears to omit Sanskrit printed pages 64–65. Check against another edition when extending to Uttaramegha 19–20.
+- Tested both private and public Meghadutam builds for 6 verses, 11 embedded references, 6 private translation/note panels, and no private source exposure. Windows/live deployment not tested.
+
+## v0.6 checkpoint — Pūrvamegha 1–6
+
+- All six original notes retained unchanged; 11 recovered references preserved. Six original Kale translations and the facsimile notes remain from v0.5.
+- Added editable Kale notes drafts for 1–6, plus pre-verse introductory notes, covering printed notes pp. 1–13 (PDF pp. 138–150). Full English discussions and footnotes transcribed in draft, Sanskrit quotations partially collated, residual bracketed gaps/uncertainties retained. Need final line-by-line verification against the printed source; do not label as a complete error-free transcription.
+- Six extended Mallinātha commentary translation drafts based on supplied notes, with references to Kale Sanskrit pp. 1–7. Important differences flagged: 1.1 prefatory gloss not present in Kale's commentary opening; 1.2 variant प्रशमदिवसे and classroom insertion; 1.4 classroom insertion; 1.6 additional quotation. The original Sanskrit panel remains as supplied.
+- 119 contextual grammar entries: 109 surface words, 10 compound-internal verbal derivatives. 7 finite verbs. Filter by form. Needs editorial verification, especially detailed derivations. Note that कौतुकाधानहेतोः modifies तस्य in 1.3, जीमूतेन is prayojyakartṛ in 1.4 according to Mallinātha, and सन्देशार्थाः is karmadhāraya in 1.5 per Mallinātha and Kale. Keep original study notes distinct when their analysis differs.
+- Literary sections distinguish explicit Mallinātha statements and independent interpretation. No forced rasa or dhvani classification. More direct kāvyaśāstra cross-references and full metre analysis remain pending.
+- All new English content closed by default. No new pictures. Private source transcriptions remain private until publication rights established. Next: verify remaining readings and Sanskrit quotations before expanding beyond 1.6.

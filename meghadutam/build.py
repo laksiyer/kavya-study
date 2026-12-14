@@ -1,6 +1,6 @@
 """Build an offline, text-only reader from editable Markdown. Standard library only."""
 from pathlib import Path
-import html, re, json, sys
+import html, re, json, sys, csv
 ROOT=Path(__file__).resolve().parent.parent
 BASE=ROOT/'private'/'meghadutam'
 ESC=html.escape
@@ -10,6 +10,8 @@ SECTION=re.compile(r'^## ([^\n]+)\n',re.M)
 
 REFERENCES = {}
 KALE = {}
+KALE_LOCAL = {}
+GRAMMAR = {}
 
 def inline(s):
     # Tokenize links before escaping; never render raw HTML or executable URLs.
@@ -62,7 +64,32 @@ def parse(path):
 def panel(name,body,opened=False):
     return '<details'+(' open' if opened else '')+'><summary>'+ESC(name)+'</summary><div class="content">'+markup(body)+'</div></details>'
 
-def kale_panels(part,n):
+def kale_source_link(page,label):
+    href='sources/kale-1934/The-Meghaduta-kAle.pdf#page='+str(int(page))
+    return f'<a href="{href}" target="_blank" rel="noopener noreferrer">{ESC(label)}</a>'
+
+def kale_local_panels(part,n):
+    ref=KALE_LOCAL.get('verses',{}).get(f'{part}.{n}')
+    if not ref:return ''
+    tr_page=ref['translation_pdf_page']; pages=ref['notes_print_pages']
+    translation=(f'<details class="kale-panel" lang="en"><summary>English — M. R. Kale: translation (1934)</summary>'
+        f'<div class="kale-content"><p class="muted">Original translation, manually transcribed from the supplied scan; typography normalized. Printed p. {tr_page-113}, PDF p. {tr_page}.</p>'
+        f'<p>{ESC(ref["translation"])}</p><p>{kale_source_link(tr_page,"Compare printed translation")}</p></div></details>')
+    scans=[]
+    for page in pages:
+        scans.append(f'<details class="kale-scan"><summary>Printed p. {page} · PDF p. {page+137}</summary><p>{kale_source_link(page+137,"Open original page in PDF")}</p>'
+            f'<a href="sources/kale-1934/notes-{page:02d}.png" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="sources/kale-1934/notes-{page:02d}.png" alt="Kale 1934 Notes, printed page {page}"></a></details>')
+    transcript=BASE/'kale-transcription'/f'{part}.{n}.md'
+    transcribed=''
+    if transcript.is_file():
+        transcribed=('<details class="kale-panel" lang="en"><summary>English — M. R. Kale: editable notes transcription (draft)</summary><div class="kale-content"><p class="muted">Transcribed from your 1934 scan. Wording and typography still need collation; bracketed passages mark missing or uncertain readings. Compare the complete facsimiles below. This text stays private.</p>'+markup(transcript.read_text(encoding='utf-8-sig'))+'</div></details>')
+    notes=(f'<details class="kale-panel" lang="en"><summary>English — M. R. Kale: complete notes (1934 facsimile)</summary>'
+        f'<div class="kale-content"><p class="muted">Printed pp. {pages[0]}–{pages[-1]}. Original pages, not summaries. Shared boundary pages may include the previous or next verse. Sanskrit quotations and footnotes are preserved. No OCR transcription has been substituted.</p>'
+        f'<p>{kale_source_link(pages[0]+137,"Open complete notes in the supplied PDF")}</p>'+''.join(scans)+'</div></details>')
+    return translation+transcribed+notes
+
+def kale_panels(part,n,public=True):
+    if not public and f'{part}.{n}' in KALE_LOCAL.get('verses',{}):return kale_local_panels(part,n)
     ref=KALE.get('verses',{}).get(f'{part}.{n}')
     if not ref:return ''
     edition=ESC(KALE['edition'])
@@ -81,7 +108,23 @@ def kale_panels(part,n):
         '<p><strong>Editorial reading guide (summary, not Kale’s wording)</strong></p><p>'+ESC(ref['summary'])+'</p>')
     return tr+notes
 
-def card(record):
+def editorial_panels(part,n):
+    p=BASE/'scholarship'/f'{part}.{n}.md'
+    if not p.is_file():return ''
+    text=p.read_text(encoding='utf-8-sig'); heads=list(SECTION.finditer(text))
+    return ''.join(panel(h[1].strip(),text[h.end():heads[i+1].start() if i+1<len(heads) else len(text)].strip()) for i,h in enumerate(heads))
+
+def grammar_panel(part,n):
+    rows=GRAMMAR.get(f'{part}.{n}',[])
+    if not rows:return ''
+    labels=['सर्वाणि','तिङन्तम्','कृदन्तम्','अन्तर्गतकृदन्तम्','सुबन्तम्','अव्ययम्','अव्ययवत्']
+    filters=''.join(f'<button type="button" data-filter="{ESC(x)}">{ESC(x)}</button>' for x in labels if x=='सर्वाणि' or any(r['category']==x for r in rows))
+    items=[]
+    for r in rows:
+        items.append('<tr data-cat="'+ESC(r['category'])+'">'+''.join('<td>'+ESC(r[k])+'</td>' for k in ['padam','category','base','analysis','meaning'])+'</tr>')
+    return ('<details class="grammar-panel"><summary>व्याकरणदीपिका · पदपरिचयः</summary><div class="content"><p class="muted">सम्पादकीयप्रारूपम् । पदच्छेदाधारितः परिचयः; समासान्तर्गतकृदन्तानि पृथक्। कृदन्तानामपि सुबन्तरूपत्वं सम्भवति। पाठपरीक्षा अपेक्षिता।</p><div class="grammar-filters">'+filters+'</div><div class="grammar-scroll"><table><thead><tr><th>पदम्</th><th>प्रकारः</th><th>धातुः / प्रातिपदिकम्</th><th>रूपविवरणम्</th><th>अर्थः</th></tr></thead><tbody>'+''.join(items)+'</tbody></table></div></div></details>')
+
+def card(record,public=True):
     part,n,lines,sec=record; id=f'MD-{part:02d}-{n:03d}'; num=f'{part}.{n}'.translate(DEV)
     # Source categories are visible and separate. English and mixed study notes remain closed by default.
     core=[]; notes=[]; other=[]
@@ -90,13 +133,28 @@ def card(record):
         elif 'अध्ययनलेखात्' in name or name.startswith(('स्वाध्यायटिप्पण्यः','प्रश्नाः')):notes.append(panel(name.replace(' (अध्ययनलेखात्)',''),body))
         else:other.append(panel(name,body))
     author='<details class="study"><summary>स्वाध्यायटिप्पण्यः · अध्ययनसङ्ग्रहः</summary><p class="muted">मूलाध्ययनलेखात् । मिश्रस्रोतांसि; पाठपरीक्षा अपेक्षिता।</p>'+''.join(notes)+'</details>' if notes else ''
-    return f'<article class="verse" id="{id}" data-num="{part}.{n}"><div class="versehead"><strong>{num}</strong><small>{"पूर्वमेघः" if part==1 else "उत्तरमेघः"} · मन्दाक्रान्ता</small></div><div class="mula">'+''.join('<div>'+ESC(l)+'</div>' for l in lines)+'</div><div class="layers">'+''.join(core)+kale_panels(part,n)+author+''.join(other)+'</div></article>'
+    return f'<article class="verse" id="{id}" data-num="{part}.{n}"><div class="versehead"><strong>{num}</strong><small>{"पूर्वमेघः" if part==1 else "उत्तरमेघः"} · मन्दाक्रान्ता</small></div><div class="mula">'+''.join('<div>'+ESC(l)+'</div>' for l in lines)+'</div><div class="layers">'+''.join(core)+editorial_panels(part,n)+kale_panels(part,n,public)+grammar_panel(part,n)+author+''.join(other)+'</div></article>'
 
 def build(out,public=True):
-    global REFERENCES, KALE
+    global REFERENCES, KALE, KALE_LOCAL, GRAMMAR
+    GRAMMAR={}
+    grammar_file=BASE/'scholarship/grammar.tsv'
+    if grammar_file.is_file():
+        with grammar_file.open(encoding='utf-8-sig',newline='') as fh:
+            for r in csv.DictReader(fh,delimiter='\t'):
+                GRAMMAR.setdefault(r['verse'],[]).append(r)
     kale_catalog=BASE/'kale-references.json'
     KALE=json.loads(kale_catalog.read_text(encoding='utf-8-sig')) if kale_catalog.is_file() else {}
-    catalog=BASE/'references-from-pdf.json'
+    KALE_LOCAL={}
+    local=BASE/'kale-local-source.json'
+    if not public and local.is_file():
+        KALE_LOCAL=json.loads(local.read_text(encoding='utf-8-sig'))
+        local_source=BASE/'sources/kale-1934'
+        if not (local_source/'The-Meghaduta-kAle.pdf').is_file():raise ValueError('Private Kale scan missing')
+        for verse in KALE_LOCAL.get('verses',{}).values():
+            for page in verse['notes_print_pages']:
+                if not (local_source/f'notes-{page:02d}.png').is_file():raise ValueError('Private Kale notes page missing: '+str(page))
+    catalog=BASE/'references-from-pdf.json' 
     REFERENCES=json.loads(catalog.read_text(encoding='utf-8-sig')) if catalog.is_file() else {}
     out=Path(out);out.mkdir(parents=True,exist_ok=True)
     folder=BASE/'notes'; manifest=BASE/'approved-files.json'
@@ -114,7 +172,15 @@ def build(out,public=True):
     if not records:raise ValueError('No Meghadutam verses')
     if len({r[:2] for r in records})!=len(records):raise ValueError('Duplicate verse ID')
     nav=''.join(f'<button class="navitem" data-target="MD-{p:02d}-{n:03d}"><small>{str(p).translate(DEV)}.{str(n).translate(DEV)}</small><span>{ESC(lines[0].split()[0])}…</span></button>' for p,n,lines,_ in records)
-    page=(Path(__file__).parent/'reader.html').read_text(encoding='utf8').replace('<!--NAV-->',nav).replace('<!--VERSES-->', '\n'.join(card(r) for r in records)).replace('<!--BACK-->', '<a href="../index.html">कुमारसम्भवम्</a>' if public else '<a href="../../index.html">कुमारसम्भवम्</a>')
+    page=(Path(__file__).parent/'reader.html').read_text(encoding='utf8').replace('<!--NAV-->',nav).replace('<!--VERSES-->', '\n'.join(card(r,public) for r in records)).replace('<!--BACK-->', '<a href="../index.html">कुमारसम्भवम्</a>' if public else '<a href="../../index.html">कुमारसम्भवम्</a>')
+    local_nav=''
+    if not public and KALE_LOCAL:
+        links=''.join('<li>'+kale_source_link(n,k)+'</li>' for k,n in KALE_LOCAL['sections'].items())
+        local_nav='<details class="notice" lang="en"><summary>M. R. Kale — complete source volume (private)</summary><p>1934 revised third edition, supplied scan. Original source stays local. Both parts are accessible here, independent of the six study verses.</p><ul>'+links+'</ul></details>'
+        intro_transcript=BASE/'kale-transcription/introduction.md'
+        if intro_transcript.is_file():local_nav+=panel('English — Kale: introductory notes (private transcription draft)',intro_transcript.read_text(encoding='utf-8-sig'))
+        page=page.replace('Full transcription is not included because the 1934 revised edition’s republication rights have not been established.','In this private reader, Kale’s actual translations for 1–6 are transcribed and his full notes are available as facsimile pages and an editable transcription draft with marked gaps. The public reader retains the source links and summaries only.')
+    page=page.replace('<!--KALE_LOCAL_NAV-->',local_nav)
     (out/'index.html').write_text(page,encoding='utf8');print(f'MEGHADUTAM BUILD OK: {len(records)} verses; text only.')
 
 def add_public(out):
