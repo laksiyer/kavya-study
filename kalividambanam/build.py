@@ -9,6 +9,17 @@ def txt(s):return '<div class="inner">'+E(s)+'</div>'
 def table(rows,cols):
  if not rows:return '<p class="muted">विश्लेषणं क्रमशः योज्यते।</p>'
  return '<div class="tablewrap"><table><thead><tr>'+''.join('<th>'+E(t)+'</th>' for t in cols)+'</tr></thead><tbody>'+''.join('<tr>'+''.join('<td>'+E(str(c))+'</td>' for c in r)+'</tr>' for r in rows)+'</tbody></table></div>'
+def clickable_split(v):
+ words=re.split(r'(\s+|[।॥])',v['split']);known={g['word'] for g in v['grammar']}
+ return '<div class="inner splitwords">'+''.join(f'<button type="button" class="wordlink" data-word="{E(w,quote=True)}">{E(w)}</button>' if w in known else E(w) for w in words)+'</div><div class="wordresult muted" aria-live="polite"></div>'
+def verb_index(data):
+ rows=[]
+ for v in data:
+  for g in v['grammar']:
+   if not g['compound'] and re.match(r'^(लट्|लृट्|लोट्|लङ्|विधिलिङ्),',g['analysis']):
+    rows.append((g['base'],g['word'],g['analysis'],v['id']))
+ rows.sort(key=lambda r:(r[0],r[3],r[1]))
+ return '<details id="verbindex" class="analysis"><summary>तिङन्तसूची · '+dev(len(rows))+' प्रयोगाः</summary><p class="muted">धातुं, पदं, लकारं वा अन्विष्यतु। श्लोकसङ्ख्यां नुदतु।</p><input type="search" id="verbsearch" placeholder="धातुः / तिङन्तम् / लकारः" aria-label="तिङन्तान्वेषणम्"><div class="tablewrap"><table><thead><tr><th>धातुः / धात्वङ्गम्</th><th>तिङन्तम्</th><th>रूपविवरणम्</th><th>श्लोकः</th></tr></thead><tbody>'+''.join(f'<tr><td>{E(b)}</td><td>{E(w)}</td><td>{E(a)}</td><td><a href="#v{n}" class="versejump">{dev(n)}</a></td></tr>' for b,w,a,n in rows)+'</tbody></table></div></details>'
 def build(out,public=True,standalone=False):
  data=json.loads((BASE/'data.json').read_text(encoding='utf8')); art=json.loads((BASE/'art/manifest.json').read_text(encoding='utf8'))
  assert [v['id'] for v in data]==list(range(1,103)); nav=[];parts=[];theme=None;out=Path(out);out.mkdir(parents=True,exist_ok=True)
@@ -23,7 +34,7 @@ def build(out,public=True,standalone=False):
    theme=t;nav.append(f'<option value="theme-{n}">{E(t)} · {dev(n)}</option>');parts.append(f'<section class="theme" id="theme-{n}"><h2>{E(t)}</h2>')
   if str(n) in art:parts.append('<figure>'+''.join(f'<img src="{image(fn)}" alt="{E(t)} — चित्रम्" loading="lazy">' for fn in art[str(n)])+'</figure>')
   parts.append(f'<article id="v{n}" data-id="{n}" data-dev="{dev(n)}"><div class="num"><a href="#v{n}">॥ {dev(n)} ॥</a> · अनुष्टुप्</div><div class="verse">{E(v["mula"])} ॥ {dev(n)} ॥</div>')
-  parts.append(detail('split','पदच्छेदः',txt(v['split']))+detail('anvaya','अन्वयः',txt(v['anvaya']))+detail('meaning','तात्पर्यम्',txt(v['meaning'])))
+  parts.append(detail('split','पदच्छेदः',clickable_split(v))+detail('anvaya','अन्वयः',txt(v['anvaya']))+detail('meaning','तात्पर्यम्',txt(v['meaning'])))
   parts.append(detail('sandhi analysis','सन्धिविच्छेदविवरणम्',table([(x['word'],x['split'],x['rule']) for x in v['sandhi']],['पदम्','विच्छेदः','सन्धिः'])))
   parts.append(detail('compound analysis','समासविग्रहः',table([(x['word'],x['base'],x['analysis']) for x in v['grammar'] if x['compound']],['समस्तपदम्','विग्रहः','समासः'])))
   parts.append(detail('grammar analysis','व्याकरणदीपिका',table([(x['word'],x['base'],x['analysis']) for x in v['grammar'] if not x['compound']],['पदम्','धातुः / प्रातिपदिकम्','रूपविवरणम्'])))
@@ -33,7 +44,7 @@ def build(out,public=True,standalone=False):
  if not public:
   src=ROOT/'private/kalividambanam/v000-1.webp'
   if src.is_file():shutil.copyfile(src,out/'cover.webp');cover='<figure><img src="cover.webp" alt="मूलपत्रस्य मुखचित्रम्"></figure>'
- s=(BASE/'reader.html').read_text(encoding='utf8').replace('<!--NAV-->',''.join(nav)).replace('<!--CONTENT-->',''.join(parts)).replace('<!--HOME-->','../index.html' if public else '../../docs/index.html').replace('<!--COVER-->',cover)
+ s=(BASE/'reader.html').read_text(encoding='utf8').replace('<!--NAV-->',''.join(nav)).replace('<!--CONTENT-->',''.join(parts)).replace('<!--HOME-->','../index.html' if public else '../../docs/index.html').replace('<!--COVER-->',cover).replace('<!--VERBINDEX-->',verb_index(data))
  (out/'index.html').write_text(s,encoding='utf8')
  if not standalone:
   (out/'art').mkdir(exist_ok=True)

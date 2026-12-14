@@ -5,3 +5,6 @@ Install Vikramārka v0.5 first if not already installed. Extract the ZIP in the 
 All study aids and personal notes are collapsed by default. Personal notes stay in browser localStorage and can be exported/imported as JSON, with no server synchronization. Local file URLs can have browser-specific storage behavior; use the published site for reliable browser-origin storage. Anyone using the same browser profile can see them. Export backups before clearing browser data or switching devices.
 
 See AGENTS.md and PROJECT_STATUS.md for source policy, progress and limitations.
+
+## v1.0
+Cumulative study release: 102 verses, 580 selected grammar/compound entries (187 compounds), 482 sandhi entries, searchable finite-verb index, clickable annotated padaccheda. See PROJECT_STATUS.md for limits and pending collation. Preserve browser note namespace.
