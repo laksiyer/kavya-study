@@ -1,6 +1,6 @@
 # विक्रमार्कचरित्रम् — agent handoff
 
-Permanent repo: F:/github/kavya-study. Read root AGENTS.md and vikramarka/PROJECT_STATUS.md first. This is one module of the shared library alongside Kumārasambhava and Meghadūtam. Never overwrite their data, private sources, notes, or rights approvals.
+Permanent repo: F:/github/kavya-study. Read root AGENTS.md and vikramarka/PROJECT_STATUS.md first. This is one module of the shared library alongside Kumārasambhava, Meghadūtam and Kaliviḍambanam. Never overwrite their data, private sources, notes, or rights approvals.
 
 ## Source and scholarly rules
 - Source of record: private/vikramarka/Vikramarka_Charitram.md, user digitization of 1905 text, with 1944 reconstructions. Preserve byte-for-byte unless the user explicitly approves a documented correction. Keep all 34 sections, 124 stable verse IDs, 121 apparatus entries and printed readings. Do not silently normalize the source.
@@ -20,3 +20,10 @@ Permanent repo: F:/github/kavya-study. Read root AGENTS.md and vikramarka/PROJEC
 
 ## Resume
 Current v0.5: all Sanskrit text; art 13/34 sections; selected aids through 13; English story 1. Next correct art for 3; then 14–32 and epilogue; finish full sandhi and samasa chapter by chapter. See PROJECT_STATUS.md for precise coverage.
+
+## v0.6 continuation (current)
+- All 124 verse IDs now have a draft padaccheda in 140 anchored reading-aid records. These are manual editorial drafts, not an independently validated sandhi engine. 16 other anchors are earlier prose aids; keep these and local edits. `chapter-study.json` has one exact source-anchored prose excerpt per section, selected compounds and 66 grammatical analyses. Mark uncertain readings rather than silently emending them. The complete prose, exhaustive samasa/grammar and translations beyond story 1 remain pending.
+- Interactive throne uses the exact-count master SVG, with links for each of 32 steps. Retain the empty throne and one small carved relief per step. No generated throne paintings substitute for verified geometry.
+- Art 21/34 sections: prologue, stories 1–20; 1 is the diagram. New art for 3 and 14–20 consists of individually cropped panels from generated sheets, intentionally displayed at their smaller native resolution. The source quote is checked against the relevant chapter. Story 8 retains approved Vishnu iconography. Remaining 21–32 + epilogue: see ILLUSTRATION_BRIEFS.md. Replace small panels with full-resolution paintings only after review.
+- Browser-local chapter notes with export/import; not encrypted, no sync, never add notes to GitHub. Browser behavior needs user testing.
+- v0.6 tested integrated four-work build, source identity, 124 IDs, 121 apparatus entries, 32 distinct throne links, HTML structure and JS syntax. Browser navigation was blocked by administrator, so no end-to-end browser certification.

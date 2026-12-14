@@ -1,0 +1,54 @@
+# Pending illustration brief: 21–32 and उपसंहारः
+Use source-faithful, textless, standalone paintings in the approved vintage Indian storybook aesthetic. Inspect anatomy and exact counts where relevant. Do not publish generated mockups.
+
+## अथैकविंशमुपाख्यानम्
+Eight siddhis present eight jewels to Vikrama in their subterranean city.
+> ततस्ता राज्ञेऽष्टौ रत्नानि ददुः
+
+## अथ द्वाविंशमुपाख्यानम्
+Kamakshi gives the Brahmin the vessel of alchemical elixir.
+> ब्राह्मणाय रसकुम्भं प्रददौ
+
+## अथ त्रयोविंशमुपाख्यानम्
+Vikrama opens the treasury to petitioners for three days.
+> दिनत्रयं कोशागारमर्थिसादकरोत्
+
+## अथ चतुर्विंशमुपाख्यानम्
+Vikrama gives the nectar vessel to the emissary despite having obtained it to revive his army.
+> गृह्यताममृतघटोऽयम्
+
+## अथ पञ्चविंशमुपाख्यानम्
+Rain returns and the people rejoice.
+> महती वृष्टिः प्रादुरभूत्
+
+## अथ षड्विंशमुपाख्यानम्
+Vikrama pulls Surabhi from the mud and cares for her.
+> स्वयमेव तां पङ्कादाकृष्य
+
+## अथ सप्तविंशमुपाख्यानम्
+Vikrama gives the three treasure pots to the gambler.
+> सोऽपि तत्कितवाय दत्त्वा
+
+## अथाष्टाविंशमुपाख्यानम्
+Vikrama asks the goddess to end human offerings.
+> तदद्यप्रभृति पुरुषमांसोपहारं परित्यज
+
+## अथैकोनत्रिंशमुपाख्यानम्
+The bard selects eight jewels from the royal treasury.
+> स्तुतिपाठकोऽपि स्वेप्सितान्यष्टौ रत्नानि गृहीत्वा
+
+## अथ त्रिंशमुपाख्यानम्
+Vikrama rewards the magician with the Pandya tribute.
+> तत्सर्वमैन्द्रजालिकाय प्रदीयताम्
+
+## अथैकत्रिंशमुपाख्यानम्
+Vikrama carries Vetala on his shoulder from the shami tree.
+> राजापि तं भूरुहं प्राप्य वेतालं स्कन्धे गृहीत्वा
+
+## अथ द्वात्रिंशमुपाख्यानम्
+Bhoja stands humbly before the empty throne.
+> राजावनतमुखस्तूष्णीमवतस्थे
+
+## उपसंहारः
+The released celestial maidens ascend to heaven; Bhoja subsequently worships the throne.
+> सर्वा अपि परिगृहीतसुरसुन्दरीविग्रहा दिवमुत्पेतुः

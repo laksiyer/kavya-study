@@ -36,6 +36,7 @@ def build(out, public=True):
     artdir=Path(__file__).parent/'art'
     art=json.loads((artdir/'manifest.json').read_text(encoding='utf8'))
     translations=json.loads((Path(__file__).parent/'translations.json').read_text(encoding='utf8'))
+    studies=json.loads((Path(__file__).parent/'chapter-study.json').read_text(encoding='utf8'))
     nav=[]; chapters=[]; meters={}; seen=set(); used=set(); count=0
     def render_aid(key,original):
         nonlocal count
@@ -79,10 +80,19 @@ def build(out, public=True):
             item=art[key]; fn=item['file']; assert re.fullmatch(r'[a-z0-9-]+\.(?:svg|webp)',fn)
             assert item['quote'] in main, ('Caption not found in source', key)
             illustration=f'<figure class="chapter-art"><img src="art/{E(fn)}" alt="{E(item["title"])}" loading="lazy"><figcaption><strong>{E(item["title"])}</strong><div>{E(item["quote"])}</div><small>{E(item["note"])}</small></figcaption></figure>'
+        study=''
+        if key in studies:
+            rec=studies[key]
+            assert rec['quote'] in body, ('Selected prose no longer matches local source',key)
+            study='<aside class="aid study" hidden><h4>व्याकरणदीपिका · चयनितं गद्यवाक्यम् <small>सम्पादकीयप्रारूपम्</small></h4><p class="excerpt">'+E(rec['quote'])+'</p><details class="excerpt-split"><summary>सन्धिविच्छेदः</summary><div class="splittext">'+E(rec['split'])+'</div></details>'
+            if rec['compounds']:
+                study+='<details><summary>समासविग्रहः</summary><dl>'+''.join('<dt>'+E(c['word'])+'</dt><dd>'+E(c['vigraha'])+'<small>'+E(c['note'])+'</small></dd>' for c in rec['compounds'])+'</dl></details>'
+            study+='<div class="word-buttons">'+''.join('<details class="word-entry"><summary>'+E(g['word'])+'</summary><div><b>'+E(g['base'])+'</b><p>'+E(g['analysis'])+'</p></div></details>' for g in rec['grammar'])+'</div></aside>'
+        notes='<details class="personal" data-note="'+E(key)+'"><summary>मम टिप्पण्यः</summary><textarea rows="4" aria-label="मम टिप्पण्यः" placeholder="अत्र स्वटिप्पणीं लिखतु…"></textarea><small class="note-status">अस्मिन् ब्राउजरे एव सुरक्षिताः ।</small></details>'
         translation=''
         if key in translations:
             translation='<aside class="aid translation" lang="en" hidden><h4>English translation <small>Independent draft</small></h4>'+''.join('<p>'+E(x)+'</p>' for x in translations[key])+'</aside>'
-        chapters.append(f'<section class="chapter" id="{cid}"><div class="chapterhead"><span class="ornament">❦</span><p>विक्रमार्कचरित्रम्</p><h2>{E(name)}</h2><span class="coverage">'+('चयनितं पठनसाहाय्यम् · प्रारूपम्' if any(a['section']==key for a in aids) else 'मूलपाठः · विश्लेषणं क्रमशः')+'</span></div>'+illustration+''.join(rendered)+translation+ '</section>')
+        chapters.append(f'<section class="chapter" id="{cid}"><div class="chapterhead"><span class="ornament">❦</span><p>विक्रमार्कचरित्रम्</p><h2>{E(name)}</h2><span class="coverage">'+('पद्यपदच्छेदः · चयनितं गद्यसाहाय्यम् · प्रारूपम्' if any(a['section']==key for a in aids) else 'चयनितं गद्यसाहाय्यम् · प्रारूपम्')+'</span></div>'+illustration+''.join(rendered)+translation+study+notes+ '</section>')
     assert len(seen)==124 and set(refs)==seen,('verse mismatch',len(seen),len(refs))
     assert len(used)==len(aids),'Reading aid no longer matches source; review before building'
     metre=''.join('<details><summary>'+E(metre_name(k))+' · '+dev(len(v))+'</summary><div class="verse-links">'+''.join(f'<a href="#{vid}">{E(dev(label))}</a>' for vid,label in v)+'</div></details>' for k,v in sorted(meters.items()))
@@ -96,7 +106,13 @@ def build(out, public=True):
     assert len(rows)==121
     app='<div class="tablewrap"><table><thead><tr>'+''.join('<th>'+x+'</th>' for x in ['#','Section','1905 edition','1944 edition','Reading','Context','Editorial reason'])+'</tr></thead><tbody>'+''.join(rows)+'</tbody></table></div>'
     template=(Path(__file__).parent/'reader.html').read_text(encoding='utf8')
-    result=template.replace('<!--NAV-->',''.join(nav)).replace('<!--CHAPTERS-->',''.join(chapters)).replace('<!--METRES-->',metre).replace('<!--APPENDIX-->',app).replace('<!--INTRO-->',E(intro)).replace('<!--HOME-->','../index.html' if public else '../../docs/index.html').replace('<!--EDITION-->','अध्ययनसंस्करणम्' if public else 'स्थानीयाध्ययनम्')
+    throne=(artdir/'throne.svg').read_text(encoding='utf8')
+    assert len(re.findall(r'data-step="\d+"',throne))==32
+    assert len(re.findall(r'<use href="#maiden"',throne))==32
+    throne=re.sub(r'(<g id="step-(\d+)" data-step="\d+">.*?</g>)',lambda m: '<a href="#chapter-'+m[2]+'" aria-label="उपाख्यानम् '+dev(m[2])+'"><title>उपाख्यानम् '+dev(m[2])+'</title>'+m[1]+'</a>',throne,flags=re.S)
+    assert len(re.findall(r'<a href="#chapter-\d+"',throne))==32
+    verb_index='<div class="verb-list">'+''.join('<a href="#chapter-'+E(k)+'">'+E(g['word'])+' · '+E(g['base'])+' <small>'+E(g['analysis'])+'</small></a>' for k,r in studies.items() for g in r['grammar'] if any(x in g['analysis'] for x in ['लिट्','लट्','लुङ्','लङ्','लोट्','लृट्']))+'</div>'
+    result=template.replace('<!--NAV-->',''.join(nav)).replace('<!--CHAPTERS-->',''.join(chapters)).replace('<!--METRES-->',metre).replace('<!--APPENDIX-->',app).replace('<!--INTRO-->',E(intro)).replace('<!--THRONE-->',throne).replace('<!--VERBS-->',verb_index).replace('<!--HOME-->','../index.html' if public else '../../docs/index.html').replace('<!--EDITION-->','अध्ययनसंस्करणम्' if public else 'स्थानीयाध्ययनम्')
     out=Path(out);out.mkdir(parents=True,exist_ok=True);(out/'index.html').write_text(result,encoding='utf8')
     dest=out/'art';dest.mkdir(exist_ok=True)
     for item in art.values(): shutil.copyfile(artdir/item['file'],dest/item['file'])

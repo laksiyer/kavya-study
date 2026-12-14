@@ -32,14 +32,14 @@ def main():
         new.append(a);existing.add(k)
     if new:
         BACKUP.mkdir(parents=True,exist_ok=True)
-        backup=BACKUP/'reading-aids-before-v05.json'
+        backup=BACKUP/'reading-aids-before-v06.json'
         if not backup.exists():shutil.copy2(aidfile,backup)
         aidfile.write_text(json.dumps(local+new,ensure_ascii=False,indent=2),encoding='utf8')
     print(f'Reading aids: {len(new)} new anchors merged; {skipped} source mismatches skipped; existing entries retained.')
     for item in json.loads((ROOT/'vikramarka/art/manifest.json').read_text(encoding='utf8')).values():
         fn=item['file']; assert re.fullmatch(r'[a-z0-9-]+\.(svg|webp)',fn)
         FILES.update({'vikramarka/art/'+fn,'docs/vikramarka/art/'+fn})
-    FILES.update({'vikramarka/art/manifest.json','vikramarka/translations.json'})
+    FILES.update({'vikramarka/art/manifest.json','vikramarka/translations.json','vikramarka/chapter-study.json','vikramarka/ILLUSTRATION_BRIEFS.md'})
     b=ROOT/'build-site.py';g=ROOT/'publish-site.py'
     if not (ROOT/'meghadutam/library.html').is_file():raise ValueError('Install the existing Kavya library update first.')
     if '/private/' not in (ROOT/'.gitignore').read_text(encoding='utf-8-sig').splitlines():raise ValueError('private/ is not explicitly ignored.')
