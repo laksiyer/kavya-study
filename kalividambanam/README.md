@@ -1,0 +1,7 @@
+# सचित्रं कलिविडम्बनम्
+
+Install Vikramārka v0.5 first if not already installed. Extract the ZIP in the existing kavya-study folder. Run setup-kalividambanam.bat; it patches the existing build and publisher (with backups in private/) and rebuilds all four readers. open-kalividambanam.bat opens the local edition. Subsequent build-site.bat regenerates docs. Run check-public.bat and inspect changes before committing. Public URL: https://laksiyer.github.io/kavya-study/kalividambanam/ . The archive contains private original DOCX/class notes; do not commit private/ or its contents. Before replacing a previously customized kalividambanam module, back it up.
+
+All study aids and personal notes are collapsed by default. Personal notes stay in browser localStorage and can be exported/imported as JSON, with no server synchronization. Local file URLs can have browser-specific storage behavior; use the published site for reliable browser-origin storage. Anyone using the same browser profile can see them. Export backups before clearing browser data or switching devices.
+
+See AGENTS.md and PROJECT_STATUS.md for source policy, progress and limitations.

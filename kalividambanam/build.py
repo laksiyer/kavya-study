@@ -1,0 +1,50 @@
+from pathlib import Path
+from html import escape as E
+import json,shutil,re,sys,base64
+BASE=Path(__file__).resolve().parent;ROOT=BASE.parent
+DEV=str.maketrans('0123456789','०१२३४५६७८९')
+def dev(n):return str(n).translate(DEV)
+def detail(cl,title,body):return f'<details class="{cl}"><summary>{title}</summary>{body}</details>'
+def txt(s):return '<div class="inner">'+E(s)+'</div>'
+def table(rows,cols):
+ if not rows:return '<p class="muted">विश्लेषणं क्रमशः योज्यते।</p>'
+ return '<div class="tablewrap"><table><thead><tr>'+''.join('<th>'+E(t)+'</th>' for t in cols)+'</tr></thead><tbody>'+''.join('<tr>'+''.join('<td>'+E(str(c))+'</td>' for c in r)+'</tr>' for r in rows)+'</tbody></table></div>'
+def build(out,public=True,standalone=False):
+ data=json.loads((BASE/'data.json').read_text(encoding='utf8')); art=json.loads((BASE/'art/manifest.json').read_text(encoding='utf8'))
+ assert [v['id'] for v in data]==list(range(1,103)); nav=[];parts=[];theme=None;out=Path(out);out.mkdir(parents=True,exist_ok=True)
+ def image(fn):
+  assert re.fullmatch(r'v\d{3}-\d+\.webp',fn)
+  path=BASE/'art'/fn
+  return 'data:image/webp;base64,'+base64.b64encode(path.read_bytes()).decode() if standalone else 'art/'+fn
+ for v in data:
+  n=v['id'];t=v['theme'];
+  if t!=theme:
+   if theme is not None:parts.append('</section>')
+   theme=t;nav.append(f'<option value="theme-{n}">{E(t)} · {dev(n)}</option>');parts.append(f'<section class="theme" id="theme-{n}"><h2>{E(t)}</h2>')
+  if str(n) in art:parts.append('<figure>'+''.join(f'<img src="{image(fn)}" alt="{E(t)} — चित्रम्" loading="lazy">' for fn in art[str(n)])+'</figure>')
+  parts.append(f'<article id="v{n}" data-id="{n}" data-dev="{dev(n)}"><div class="num"><a href="#v{n}">॥ {dev(n)} ॥</a> · अनुष्टुप्</div><div class="verse">{E(v["mula"])} ॥ {dev(n)} ॥</div>')
+  parts.append(detail('split','पदच्छेदः',txt(v['split']))+detail('anvaya','अन्वयः',txt(v['anvaya']))+detail('meaning','तात्पर्यम्',txt(v['meaning'])))
+  parts.append(detail('sandhi analysis','सन्धिविच्छेदविवरणम्',table([(x['word'],x['split'],x['rule']) for x in v['sandhi']],['पदम्','विच्छेदः','सन्धिः'])))
+  parts.append(detail('compound analysis','समासविग्रहः',table([(x['word'],x['base'],x['analysis']) for x in v['grammar'] if x['compound']],['समस्तपदम्','विग्रहः','समासः'])))
+  parts.append(detail('grammar analysis','व्याकरणदीपिका',table([(x['word'],x['base'],x['analysis']) for x in v['grammar'] if not x['compound']],['पदम्','धातुः / प्रातिपदिकम्','रूपविवरणम्'])))
+  if v['notes']:parts.append(detail('foot','टिप्पण्यः · पाठान्तराणि',''.join('<p>'+E(x)+'</p>' for x in v['notes'])))
+  parts.append(detail('personal','मम टिप्पण्यः','<p>Saved locally in this browser profile; anyone sharing the profile may read them. No website upload. Use the backup tools at the bottom.</p><textarea aria-label="मम टिप्पण्यः" placeholder="अत्र लिखतु…"></textarea><button class="clear" type="button">विलोपः</button> <small class="savestatus" aria-live="polite"></small>')+'</article>')
+ parts.append('</section>'); cover=''
+ if not public:
+  src=ROOT/'private/kalividambanam/v000-1.webp'
+  if src.is_file():shutil.copyfile(src,out/'cover.webp');cover='<figure><img src="cover.webp" alt="मूलपत्रस्य मुखचित्रम्"></figure>'
+ s=(BASE/'reader.html').read_text(encoding='utf8').replace('<!--NAV-->',''.join(nav)).replace('<!--CONTENT-->',''.join(parts)).replace('<!--HOME-->','../index.html' if public else '../../docs/index.html').replace('<!--COVER-->',cover)
+ (out/'index.html').write_text(s,encoding='utf8')
+ if not standalone:
+  (out/'art').mkdir(exist_ok=True)
+  for f in art.values():
+   for fn in f:shutil.copyfile(BASE/'art'/fn,out/'art'/fn)
+ print('KALIVIDAMBANAM BUILD OK:',len(data),'verses;',sum(map(len,art.values())),'illustrations;',sum(len(v['grammar']) for v in data),'grammar/compound entries;',sum(len(v['sandhi']) for v in data),'sandhi entries')
+ return out/'index.html'
+def add_public(out):
+ out=Path(out);build(out/'kalividambanam');p=out/'index.html';s=p.read_text(encoding='utf8');anchor='</a></div><details><summary>ग्रन्थसन्दर्भाः';assert s.count(anchor)==1,'Library template differs'
+ card='</a><a class="book" href="kalividambanam/index.html"><svg viewBox="0 0 90 62" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M45 52Q26 39 8 45V10Q28 4 45 18Q62 4 82 10V45Q64 39 45 52Z M45 18V52 M18 20L35 24 M18 30L35 34 M55 24L72 20 M55 34L72 30"/></svg><span class="sub">महाकविः नीलकण्ठदीक्षितः · व्यङ्ग्यकाव्यम्</span><h2>कलिविडम्बनम्</h2><p>सचित्रम् · १०२ श्लोकाः</p><p class="sub">व्याकरणदीपिका · मम टिप्पण्यः</p><span class="enter">अध्ययनम् →</span></a></div><details><summary>ग्रन्थसन्दर्भाः'
+ p.write_text(s.replace(anchor,card,1),encoding='utf8')
+if __name__=='__main__':
+ try:build(ROOT/'private/kalividambanam',False)
+ except Exception as e:print('BUILD STOPPED:',e);sys.exit(1)

@@ -128,6 +128,8 @@ def main():
         add_public(out)
         from vikramarka.build import add_public as add_vikramarka
         add_vikramarka(out)
+        from kalividambanam.build import add_public as add_kalividambanam
+        add_kalividambanam(out)
         (out/'.nojekyll').touch()
         # Never merge into old output: stale images must disappear. Refuse to overwrite arbitrary folders.
         if DOCS.exists() and not (DOCS/'.kavya-generated').is_file(): raise ValueError('Existing docs folder not owned by this builder. Back it up and rename it first.')
