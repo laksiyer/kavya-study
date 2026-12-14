@@ -1,4 +1,4 @@
-# विक्रमार्कचरित्रम् · 0.6
+# विक्रमार्कचरित्रम् · v1.0 RC1
 Extract into existing F:\github\kavya-study, run setup-vikramarka.bat, inspect docs/index.html, then check-public.bat before reviewing GitHub Desktop changes and pushing. No separate repository. Includes 0.1 reader and seed source for new installations; existing source and reading-aid files preserved. Requires existing Meghadutam library integration. Subsequent builds use build-site.bat; local preview open-vikramarka.bat. No internet downloads needed.
 
 All 34 text sections readable. Image files under vikramarka/art; exact whitelist extended by setup. New art needs new manifest entry, verified caption, and setup rerun. Translation is an independent draft in translations.json, not original source. Full source and aids stay under private; output only generated reader and explicitly selected art. See PROJECT_STATUS.md.
@@ -14,3 +14,6 @@ Illustration coverage: 13 of 34 sections (prologue, stories 1, 2, 4–13). Stori
 
 ## v0.6
 Run setup-vikramarka.bat again, after extracting into the existing repository. Preserves existing private source and local aid records, merging new anchors. All 124 verses now have draft padaccheda, 34 selected prose studies and 21 illustrated sections. Click any of 32 steps in the expandable throne navigator. Chapter notes are stored locally in the current browser, with JSON export/import. Full prose analysis and remaining 13 paintings are not complete; see PROJECT_STATUS.md and ILLUSTRATION_BRIEFS.md.
+
+## v1.0 RC1
+Cumulative release candidate; no need to reinstall v0.6. Extract into the existing repository, run setup-vikramarka.bat, inspect docs/vikramarka/index.html, and run check-public.bat. Sanskrit and English synopses for all 34 sections, 47 selected prose studies, searchable 52-entry verb index, 25 sections represented with art (one provisional). Final artwork remains pending for 25–32 and the epilogue, and the story 21 illustration needs correction. Full prose analysis and full translations beyond story 1 remain incomplete. See PROJECT_STATUS.md and AGENTS.md. Original text unchanged.

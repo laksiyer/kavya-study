@@ -39,7 +39,7 @@ def main():
     for item in json.loads((ROOT/'vikramarka/art/manifest.json').read_text(encoding='utf8')).values():
         fn=item['file']; assert re.fullmatch(r'[a-z0-9-]+\.(svg|webp)',fn)
         FILES.update({'vikramarka/art/'+fn,'docs/vikramarka/art/'+fn})
-    FILES.update({'vikramarka/art/manifest.json','vikramarka/translations.json','vikramarka/chapter-study.json','vikramarka/ILLUSTRATION_BRIEFS.md'})
+    FILES.update({'vikramarka/art/manifest.json','vikramarka/translations.json','vikramarka/chapter-study.json','vikramarka/ILLUSTRATION_BRIEFS.md','vikramarka/chapter-summaries.json','vikramarka/extra-study.json'})
     b=ROOT/'build-site.py';g=ROOT/'publish-site.py'
     if not (ROOT/'meghadutam/library.html').is_file():raise ValueError('Install the existing Kavya library update first.')
     if '/private/' not in (ROOT/'.gitignore').read_text(encoding='utf-8-sig').splitlines():raise ValueError('private/ is not explicitly ignored.')

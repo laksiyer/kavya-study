@@ -37,6 +37,9 @@ def build(out, public=True):
     art=json.loads((artdir/'manifest.json').read_text(encoding='utf8'))
     translations=json.loads((Path(__file__).parent/'translations.json').read_text(encoding='utf8'))
     studies=json.loads((Path(__file__).parent/'chapter-study.json').read_text(encoding='utf8'))
+    summaries=json.loads((Path(__file__).parent/'chapter-summaries.json').read_text(encoding='utf8'))
+    extra=json.loads((Path(__file__).parent/'extra-study.json').read_text(encoding='utf8'))
+    assert set(summaries)=={'p','e'}|{str(i) for i in range(1,33)}
     nav=[]; chapters=[]; meters={}; seen=set(); used=set(); count=0
     def render_aid(key,original):
         nonlocal count
@@ -81,10 +84,9 @@ def build(out, public=True):
             assert item['quote'] in main, ('Caption not found in source', key)
             illustration=f'<figure class="chapter-art"><img src="art/{E(fn)}" alt="{E(item["title"])}" loading="lazy"><figcaption><strong>{E(item["title"])}</strong><div>{E(item["quote"])}</div><small>{E(item["note"])}</small></figcaption></figure>'
         study=''
-        if key in studies:
-            rec=studies[key]
+        for rec in ([studies[key]] if key in studies else [])+extra.get(key,[]):
             assert rec['quote'] in body, ('Selected prose no longer matches local source',key)
-            study='<aside class="aid study" hidden><h4>व्याकरणदीपिका · चयनितं गद्यवाक्यम् <small>सम्पादकीयप्रारूपम्</small></h4><p class="excerpt">'+E(rec['quote'])+'</p><details class="excerpt-split"><summary>सन्धिविच्छेदः</summary><div class="splittext">'+E(rec['split'])+'</div></details>'
+            study+='<aside class="aid study" hidden><h4>व्याकरणदीपिका · चयनितं गद्यवाक्यम् <small>सम्पादकीयप्रारूपम्</small></h4><p class="excerpt">'+E(rec['quote'])+'</p><details class="excerpt-split"><summary>सन्धिविच्छेदः</summary><div class="splittext">'+E(rec['split'])+'</div></details>'
             if rec['compounds']:
                 study+='<details><summary>समासविग्रहः</summary><dl>'+''.join('<dt>'+E(c['word'])+'</dt><dd>'+E(c['vigraha'])+'<small>'+E(c['note'])+'</small></dd>' for c in rec['compounds'])+'</dl></details>'
             study+='<div class="word-buttons">'+''.join('<details class="word-entry"><summary>'+E(g['word'])+'</summary><div><b>'+E(g['base'])+'</b><p>'+E(g['analysis'])+'</p></div></details>' for g in rec['grammar'])+'</div></aside>'
@@ -92,7 +94,10 @@ def build(out, public=True):
         translation=''
         if key in translations:
             translation='<aside class="aid translation" lang="en" hidden><h4>English translation <small>Independent draft</small></h4>'+''.join('<p>'+E(x)+'</p>' for x in translations[key])+'</aside>'
-        chapters.append(f'<section class="chapter" id="{cid}"><div class="chapterhead"><span class="ornament">❦</span><p>विक्रमार्कचरित्रम्</p><h2>{E(name)}</h2><span class="coverage">'+('पद्यपदच्छेदः · चयनितं गद्यसाहाय्यम् · प्रारूपम्' if any(a['section']==key for a in aids) else 'चयनितं गद्यसाहाय्यम् · प्रारूपम्')+'</span></div>'+illustration+''.join(rendered)+translation+study+notes+ '</section>')
+        rec=summaries[key]
+        synopsis='<details class="chapter-summary"><summary>कथासारः · '+E(rec['title'])+'</summary><p>'+E(rec['sa'])+'</p></details>'
+        english='<aside class="aid translation english-summary" lang="en" hidden><h4>English synopsis <small>Summary, not a full translation</small></h4><p>'+E(rec['en'])+'</p></aside>'
+        chapters.append(f'<section class="chapter" id="{cid}"><div class="chapterhead"><span class="ornament">❦</span><p>विक्रमार्कचरित्रम्</p><h2>{E(name)}</h2><span class="coverage">'+('पद्यपदच्छेदः · चयनितं गद्यसाहाय्यम् · प्रारूपम्' if any(a['section']==key for a in aids) else 'चयनितं गद्यसाहाय्यम् · प्रारूपम्')+'</span></div>'+illustration+synopsis+english+''.join(rendered)+translation+study+notes+ '</section>')
     assert len(seen)==124 and set(refs)==seen,('verse mismatch',len(seen),len(refs))
     assert len(used)==len(aids),'Reading aid no longer matches source; review before building'
     metre=''.join('<details><summary>'+E(metre_name(k))+' · '+dev(len(v))+'</summary><div class="verse-links">'+''.join(f'<a href="#{vid}">{E(dev(label))}</a>' for vid,label in v)+'</div></details>' for k,v in sorted(meters.items()))
@@ -111,7 +116,8 @@ def build(out, public=True):
     assert len(re.findall(r'<use href="#maiden"',throne))==32
     throne=re.sub(r'(<g id="step-(\d+)" data-step="\d+">.*?</g>)',lambda m: '<a href="#chapter-'+m[2]+'" aria-label="उपाख्यानम् '+dev(m[2])+'"><title>उपाख्यानम् '+dev(m[2])+'</title>'+m[1]+'</a>',throne,flags=re.S)
     assert len(re.findall(r'<a href="#chapter-\d+"',throne))==32
-    verb_index='<div class="verb-list">'+''.join('<a href="#chapter-'+E(k)+'">'+E(g['word'])+' · '+E(g['base'])+' <small>'+E(g['analysis'])+'</small></a>' for k,r in studies.items() for g in r['grammar'] if any(x in g['analysis'] for x in ['लिट्','लट्','लुङ्','लङ्','लोट्','लृट्']))+'</div>'
+    all_studies=[(k,r) for k,r in studies.items()]+[(k,r) for k,rs in extra.items() for r in rs]
+    verb_index='<div class="verb-list">'+''.join('<a href="#chapter-'+E(k)+'">'+E(g['word'])+' · '+E(g['base'])+' <small>'+E(g['analysis'])+'</small></a>' for k,r in all_studies for g in r['grammar'] if any(x in g['analysis'] for x in ['लिट्','लट्','लुङ्','लङ्','लोट्','लृट्']))+'</div>'
     result=template.replace('<!--NAV-->',''.join(nav)).replace('<!--CHAPTERS-->',''.join(chapters)).replace('<!--METRES-->',metre).replace('<!--APPENDIX-->',app).replace('<!--INTRO-->',E(intro)).replace('<!--THRONE-->',throne).replace('<!--VERBS-->',verb_index).replace('<!--HOME-->','../index.html' if public else '../../docs/index.html').replace('<!--EDITION-->','अध्ययनसंस्करणम्' if public else 'स्थानीयाध्ययनम्')
     out=Path(out);out.mkdir(parents=True,exist_ok=True);(out/'index.html').write_text(result,encoding='utf8')
     dest=out/'art';dest.mkdir(exist_ok=True)

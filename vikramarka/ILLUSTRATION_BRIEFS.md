@@ -1,4 +1,6 @@
-# Pending illustration brief: 21–32 and उपसंहारः
+# Illustration briefs: 21–32 and उपसंहारः
+
+RC1 status: 21 provisional (incomplete visible count); 22–24 installed; 25–32 and उपसंहारः still pending. Keep installed 22–24 and replace 21 after review.
 Use source-faithful, textless, standalone paintings in the approved vintage Indian storybook aesthetic. Inspect anatomy and exact counts where relevant. Do not publish generated mockups.
 
 ## अथैकविंशमुपाख्यानम्
