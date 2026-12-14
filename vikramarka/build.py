@@ -82,7 +82,7 @@ def build(out, public=True):
         translation=''
         if key in translations:
             translation='<aside class="aid translation" lang="en" hidden><h4>English translation <small>Independent draft</small></h4>'+''.join('<p>'+E(x)+'</p>' for x in translations[key])+'</aside>'
-        chapters.append(f'<section class="chapter" id="{cid}"><div class="chapterhead"><span class="ornament">❦</span><p>विक्रमार्कचरित्रम्</p><h2>{E(name)}</h2><span class="coverage">'+('आरम्भे पठनसाहाय्यम्' if i==0 else 'सन्धिविच्छेदः · चयनितसमासाः' if i==1 else 'मूलपाठः · विश्लेषणं क्रमशः')+'</span></div>'+illustration+''.join(rendered)+translation+ '</section>')
+        chapters.append(f'<section class="chapter" id="{cid}"><div class="chapterhead"><span class="ornament">❦</span><p>विक्रमार्कचरित्रम्</p><h2>{E(name)}</h2><span class="coverage">'+('चयनितं पठनसाहाय्यम् · प्रारूपम्' if any(a['section']==key for a in aids) else 'मूलपाठः · विश्लेषणं क्रमशः')+'</span></div>'+illustration+''.join(rendered)+translation+ '</section>')
     assert len(seen)==124 and set(refs)==seen,('verse mismatch',len(seen),len(refs))
     assert len(used)==len(aids),'Reading aid no longer matches source; review before building'
     metre=''.join('<details><summary>'+E(metre_name(k))+' · '+dev(len(v))+'</summary><div class="verse-links">'+''.join(f'<a href="#{vid}">{E(dev(label))}</a>' for vid,label in v)+'</div></details>' for k,v in sorted(meters.items()))

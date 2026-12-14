@@ -6,3 +6,8 @@ All 34 text sections readable. Image files under vikramarka/art; exact whitelist
 Version 0.3: all 11 metre labels display in Devanagari in both the verse headers and the index; the original Markdown remains unchanged. The dedication is a muted, collapsed कृतज्ञता section near the footer, not in the hero.
 
 Version 0.4: the collapsed acknowledgement also credits Viveka Mahodaya for the OCR method, error reduction and digitization assistance. No source, art or teaching-aid changes.
+
+
+Version 0.5: cumulative update; new art and excerpt aids through story 13. Run setup-vikramarka.bat again to merge new aids and update the publishing whitelist. Existing local anchors win. Read AGENTS.md and PROJECT_STATUS.md for handoff.
+
+Illustration coverage: 13 of 34 sections (prologue, stories 1, 2, 4–13). Stories 7 and 12 retain the requested narrative artwork. Story 3 and 14–32, epilogue still pending.

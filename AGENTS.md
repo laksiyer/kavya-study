@@ -36,3 +36,7 @@ Scope KS 1.1–1.17 (Himālaya description). Retain original notes and images pr
 
 ## Meghadūtam module
 See meghadutam/README.md and meghadutam/PROJECT_STATUS.md. Text-only reader; editable private Markdown; preserve raw sources, uncertain attributions, and all English in closed dropdowns. Do not publish unapproved new notes.
+
+
+## Vikramārka module handoff
+Read vikramarka/AGENTS.md and vikramarka/PROJECT_STATUS.md before changing this module. Preserve both other readers and all private source files.
