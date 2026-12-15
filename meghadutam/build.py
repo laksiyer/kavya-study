@@ -133,7 +133,7 @@ def card(record,public=True):
         elif 'अध्ययनलेखात्' in name or name.startswith(('स्वाध्यायटिप्पण्यः','प्रश्नाः')):notes.append(panel(name.replace(' (अध्ययनलेखात्)',''),body))
         else:other.append(panel(name,body))
     author='<details class="study"><summary>स्वाध्यायटिप्पण्यः · अध्ययनसङ्ग्रहः</summary><p class="muted">मूलाध्ययनलेखात् । मिश्रस्रोतांसि; पाठपरीक्षा अपेक्षिता।</p>'+''.join(notes)+'</details>' if notes else ''
-    return f'<article class="verse" id="{id}" data-num="{part}.{n}"><div class="versehead"><strong>{num}</strong><small>{"पूर्वमेघः" if part==1 else "उत्तरमेघः"} · मन्दाक्रान्ता</small></div><div class="mula">'+''.join('<div>'+ESC(l)+'</div>' for l in lines)+'</div><div class="layers">'+''.join(core)+editorial_panels(part,n)+kale_panels(part,n,public)+grammar_panel(part,n)+author+''.join(other)+'</div></article>'
+    return f'<article class="verse" id="{id}" data-num="{part}.{n}"><div class="versehead"><strong>{num}</strong><small>{"पूर्वमेघः" if part==1 else "उत्तरमेघः"} · मन्दाक्रान्ता</small></div><div class="mula">'+''.join('<div tabindex="0" data-audio-id="'+id+'-p'+str(i+1)+'">'+ESC(l)+'</div>' for i,l in enumerate(lines))+'</div><div class="layers">'+''.join(core)+editorial_panels(part,n)+kale_panels(part,n,public)+grammar_panel(part,n)+author+''.join(other)+'</div></article>'
 
 def build(out,public=True):
     global REFERENCES, KALE, KALE_LOCAL, GRAMMAR
@@ -181,6 +181,12 @@ def build(out,public=True):
         if intro_transcript.is_file():local_nav+=panel('English — Kale: introductory notes (private transcription draft)',intro_transcript.read_text(encoding='utf-8-sig'))
         page=page.replace('Full transcription is not included because the 1934 revised edition’s republication rights have not been established.','In this private reader, Kale’s actual translations for 1–6 are transcribed and his full notes are available as facsimile pages and an editable transcription draft with marked gaps. The public reader retains the source links and summaries only.')
     page=page.replace('<!--KALE_LOCAL_NAV-->',local_nav)
+    shared=ROOT/'shared-audio'
+    if shared.is_dir():
+        page=page.replace('<!--AUDIO_CSS-->',(shared/'reader.css').read_text(encoding='utf8'))
+        page=page.replace('<!--AUDIO_PANEL-->',(shared/'panel.html').read_text(encoding='utf8'))
+        page=page.replace('/* AUDIO_ENGINE */',(shared/'reader.js').read_text(encoding='utf8'))
+        page=page.replace('/* AUDIO_INIT */',"SanskritAudio.mount(document.getElementById('audio-panel'),{targetRoot:document.getElementById('verses'),onActivate:el=>{const v=el.closest('.verse');if(v.hidden)select(verses.indexOf(v));}});")
     (out/'index.html').write_text(page,encoding='utf8');print(f'MEGHADUTAM BUILD OK: {len(records)} verses; text only.')
 
 def add_public(out):

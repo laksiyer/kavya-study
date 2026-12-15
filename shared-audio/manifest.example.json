@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "work": "meghadutam",
+  "edition": "Kale 1934",
+  "audio": "example.mp3",
+  "status": "example_only_not_real_timings",
+  "segments": [
+    {"id":"MD-01-007-p1","text":"संतप्तानां त्वमसि शरणं तत्पयोद प्रियायाः","start":0,"end":5}
+  ]
+}

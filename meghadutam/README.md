@@ -42,3 +42,6 @@ Requires v0.5 installed (earlier 0.1–0.4 modules and library should already be
 - Public output continues to exclude all local Kale scans, verbatim English translations and editable notes drafts. It keeps the earlier source links and summaries; don't export the private text without checking republication rights. English panels remain closed by default.
 
 Use the original Markdown note files for future classroom annotations. Keep the separate scholarship sidecars for editorial translations and grammatical data; no need to copy the source commentary or Kale notes into every personal note.
+
+## v0.7 installation
+Extract the overlay at the existing kavya-study root (requires v0.6 and the integrated library). Run `setup-meghadutam-v07.bat`, then `check-public.bat`. The installer merges the four new private editable notes and grammar entries without overwriting any differing local note; back up your repository first. The shared audio control is collapsed by default. Select local files; no audio is published. See `shared-audio/README.md`. The new text uses Kale's order (9 तां चावश्यम्, 10 मन्दं मन्दम्). Existing images and other works are untouched.
