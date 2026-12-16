@@ -1,0 +1,9 @@
+# Vikramarka two-edition policy
+- The condensed edition at `docs/vikramarka/index.html` remains the primary study text. Prioritize complete prose analysis, sandhi, compounds, grammatical accuracy and eventual translation there.
+- The complete 1944 Vavilla proofread edition is a companion at `docs/vikramarka/vavilla.html`. Preserve its exact supplied source, Southern orthography, printed numbering, 345 distinct verse IDs and 41 footnotes. Do not silently apply conjectures. The source is under `private/vikramarka/vavilla/`; only the rendered text is intended for public release.
+- Reuse the 34 existing chapter illustrations by path, without duplicating images or assuming an illustration proves a reading. No new images needed for the companion.
+- Match chapters by sequence. Verse links require a unique normalized exact match within the corresponding chapter; punctuation, whitespace and numerals are removed, not Devanagari letter distinctions. No automatic transfer of grammar, audio, or translations. Preserve separate edition identifiers (e.g. `condensed:v-001` and `vavilla:v-001`) in future shared audio manifests and study data.
+- Chandas labels are supplied source classifications, not an independent metrical audit. Future enrichment: review variant alignments selectively; extract metre examples for Piṅgala-chitradīpikā with source references. Retain the shared audio approach but do not add unverified timestamps.
+- Prioritize Meghadūtam over exhaustive analysis of this companion. Do not change other readers or root build hooks unnecessarily.
+
+- Keep the single existing library entry; default to the condensed reader. Both editions show the same two-tab switch, retaining chapter context and never carrying a verse ID between editions. Keep edition-specific controls out of the other reader.

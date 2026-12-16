@@ -1,0 +1,7 @@
+# Vavilla reference reader v0.2
+
+Requires existing `kavya-study` with Vikramarka v1.0 installed. Extract the patch into the repository root. Run `setup-vavilla.bat`, review `docs/vikramarka/index.html` and the two edition tabs, and run `check-public.bat`. Review the GitHub Desktop changes before committing/pushing. No upload occurs automatically. The installer adds hooks to the existing public builder and allowlist and preserves backups in ignored `private/`. It stops if the expected hook is missing.
+
+The companion includes all 34 sections, 345 verse IDs, 41 linked footnotes, 20 source metre classifications, full text search, chapter navigation, font size and artwork visibility. It references the existing illustrations in `docs/vikramarka/art/`. Exact normalized matches have links to the condensed verse where unique within the same chapter; the edition tabs retain the selected chapter. No new grammar, notes-storage or audio alignment is included in this initial reference edition. Source is preserved as uploaded; not independently collated. Check publication rights/permission for the supplied editorial material before public deployment.
+
+Student-facing navigation: the existing Vikramarka index remains the default, and the two compact tabs appear on both pages. Switching preserves the current chapter (including prologue and epilogue), never a potentially conflicting verse ID. Chapter navigation and search remain edition-local. No new library card, no new landing page.

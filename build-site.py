@@ -128,6 +128,8 @@ def main():
         add_public(out)
         from vikramarka.build import add_public as add_vikramarka
         add_vikramarka(out)
+        from vikramarka.vavilla.build import add_public as add_vavilla
+        add_vavilla(out)
         from kalividambanam.build import add_public as add_kalividambanam
         add_kalividambanam(out)
         (out/'.nojekyll').touch()
